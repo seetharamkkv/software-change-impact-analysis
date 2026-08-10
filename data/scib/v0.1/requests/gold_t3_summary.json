@@ -1,0 +1,229 @@
+{
+  "n_samples": 30,
+  "n_with_positive_t3": 15,
+  "n_gold_positive_labels_total": 339,
+  "rows": [
+    {
+      "sample_id": "psf/requests::0e28c8f1::16b418b4",
+      "source": "mutation",
+      "n_gold_nodeids": 1,
+      "n_gold_entities": 7,
+      "tier": "gold",
+      "ambiguous": false
+    },
+    {
+      "sample_id": "psf/requests::147c8511::6e5b15d5",
+      "source": "mutation",
+      "n_gold_nodeids": 1,
+      "n_gold_entities": 7,
+      "tier": "gold",
+      "ambiguous": false
+    },
+    {
+      "sample_id": "psf/requests::16b418b4::4d394574",
+      "source": "bronze_proxy",
+      "n_gold_entities": 0,
+      "tier": "bronze"
+    },
+    {
+      "sample_id": "psf/requests::1dcf3b71::da9996fe",
+      "source": "bronze_proxy",
+      "n_gold_entities": 0,
+      "tier": "bronze"
+    },
+    {
+      "sample_id": "psf/requests::2c193bda::8112fcc7",
+      "source": "mutation",
+      "n_gold_nodeids": 5,
+      "n_gold_entities": 29,
+      "tier": "gold",
+      "ambiguous": false
+    },
+    {
+      "sample_id": "psf/requests::2d551768::2a6f290b",
+      "source": "mutation",
+      "n_gold_nodeids": 17,
+      "n_gold_entities": 55,
+      "tier": "gold",
+      "ambiguous": false
+    },
+    {
+      "sample_id": "psf/requests::2ecdb685::dfe46c1b",
+      "source": "mutation",
+      "n_gold_nodeids": 1,
+      "n_gold_entities": 22,
+      "tier": "gold",
+      "ambiguous": false
+    },
+    {
+      "sample_id": "psf/requests::30222533::74ea7cf7",
+      "source": "mutation",
+      "n_gold_nodeids": 1,
+      "n_gold_entities": 7,
+      "tier": "gold",
+      "ambiguous": false
+    },
+    {
+      "sample_id": "psf/requests::4d394574::bda7f017",
+      "source": "mutation",
+      "n_gold_nodeids": 1,
+      "n_gold_entities": 7,
+      "tier": "gold",
+      "ambiguous": false
+    },
+    {
+      "sample_id": "psf/requests::51716c4e::87d63de8",
+      "source": "bronze_proxy",
+      "n_gold_entities": 0,
+      "tier": "bronze"
+    },
+    {
+      "sample_id": "psf/requests::60865f21::e36f3459",
+      "source": "mutation",
+      "n_gold_nodeids": 2,
+      "n_gold_entities": 22,
+      "tier": "gold",
+      "ambiguous": false
+    },
+    {
+      "sample_id": "psf/requests::61c324da::16a17a3c",
+      "source": "bronze_proxy",
+      "n_gold_entities": 0,
+      "tier": "bronze"
+    },
+    {
+      "sample_id": "psf/requests::678fca84::e9fa2e2d",
+      "source": "bronze_proxy",
+      "n_gold_entities": 0,
+      "tier": "bronze"
+    },
+    {
+      "sample_id": "psf/requests::6e5b15d5::22db55a8",
+      "source": "mutation",
+      "n_gold_nodeids": 1,
+      "n_gold_entities": 0,
+      "tier": "gold",
+      "ambiguous": false
+    },
+    {
+      "sample_id": "psf/requests::7104ad4b::c57f1f0c",
+      "source": "mutation",
+      "n_gold_nodeids": 1,
+      "n_gold_entities": 49,
+      "tier": "gold",
+      "ambiguous": false
+    },
+    {
+      "sample_id": "psf/requests::73793ce4::0e28c8f1",
+      "source": "bronze_proxy",
+      "n_gold_entities": 0,
+      "tier": "bronze"
+    },
+    {
+      "sample_id": "psf/requests::74ea7cf7::147c8511",
+      "source": "bronze_proxy",
+      "n_gold_entities": 0,
+      "tier": "bronze"
+    },
+    {
+      "sample_id": "psf/requests::7f694b79::26bea1e4",
+      "source": "mutation",
+      "n_gold_nodeids": 1,
+      "n_gold_entities": 7,
+      "tier": "gold",
+      "ambiguous": false
+    },
+    {
+      "sample_id": "psf/requests::87d63de8::f2629e9e",
+      "source": "mutation",
+      "n_gold_nodeids": 1,
+      "n_gold_entities": 7,
+      "tier": "gold",
+      "ambiguous": false
+    },
+    {
+      "sample_id": "psf/requests::a5e7169e::210095fd",
+      "source": "mutation",
+      "n_gold_nodeids": 1,
+      "n_gold_entities": 21,
+      "tier": "gold",
+      "ambiguous": false
+    },
+    {
+      "sample_id": "psf/requests::cb233a10::79f2ec3a",
+      "source": "mutation",
+      "n_gold_nodeids": 1,
+      "n_gold_entities": 21,
+      "tier": "gold",
+      "ambiguous": false
+    },
+    {
+      "sample_id": "psf/requests::cdbc2e27::fecf3dc4",
+      "source": "mutation",
+      "n_gold_nodeids": 0,
+      "n_gold_entities": 0,
+      "tier": "silver",
+      "ambiguous": true
+    },
+    {
+      "sample_id": "psf/requests::d3d50443::b639e66c",
+      "source": "bronze_proxy",
+      "n_gold_entities": 0,
+      "tier": "bronze"
+    },
+    {
+      "sample_id": "psf/requests::da9996fe::73793ce4",
+      "source": "mutation",
+      "n_gold_nodeids": 0,
+      "n_gold_entities": 0,
+      "tier": "silver",
+      "ambiguous": true
+    },
+    {
+      "sample_id": "psf/requests::e90852d2::7f694b79",
+      "source": "mutation",
+      "n_gold_nodeids": 0,
+      "n_gold_entities": 0,
+      "tier": "silver",
+      "ambiguous": true
+    },
+    {
+      "sample_id": "psf/requests::e9fa2e2d::d63e94f5",
+      "source": "mutation",
+      "n_gold_nodeids": 0,
+      "n_gold_entities": 0,
+      "tier": "silver",
+      "ambiguous": true
+    },
+    {
+      "sample_id": "psf/requests::eb07385b::61c324da",
+      "source": "bronze_proxy",
+      "n_gold_entities": 0,
+      "tier": "bronze"
+    },
+    {
+      "sample_id": "psf/requests::ec78348c::e90852d2",
+      "source": "mutation",
+      "n_gold_nodeids": 0,
+      "n_gold_entities": 0,
+      "tier": "silver",
+      "ambiguous": true
+    },
+    {
+      "sample_id": "psf/requests::f2629e9e::2ad18e0e",
+      "source": "mutation",
+      "n_gold_nodeids": 1,
+      "n_gold_entities": 49,
+      "tier": "gold",
+      "ambiguous": false
+    },
+    {
+      "sample_id": "psf/requests::fecf3dc4::2ecdb685",
+      "source": "mutation",
+      "n_gold_nodeids": 1,
+      "n_gold_entities": 29,
+      "tier": "gold",
+      "ambiguous": false
+    }
+  ]
+}

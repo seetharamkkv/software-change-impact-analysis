@@ -1,0 +1,42 @@
+{
+  "repo_id": "encode/httpx",
+  "config": "configs\\repos\\httpx.yaml",
+  "n_requested": 25,
+  "n_built": 25,
+  "n_errors": 0,
+  "sample_ids": [
+    "encode/httpx::1d526a01::1a660147",
+    "encode/httpx::b4b27ff6::08eff926",
+    "encode/httpx::a11fc384::b4b27ff6",
+    "encode/httpx::3b9060ee::a11fc384",
+    "encode/httpx::2318fd82::3b9060ee",
+    "encode/httpx::2c51edd0::2318fd82",
+    "encode/httpx::90538a3b::1e110964",
+    "encode/httpx::f8981f3d::90538a3b",
+    "encode/httpx::b471f01d::f8981f3d",
+    "encode/httpx::5b5f6d8e::b471f01d",
+    "encode/httpx::90d71e63::fd60b181",
+    "encode/httpx::87f39f12::cc206cf2",
+    "encode/httpx::c51e0466::87f39f12",
+    "encode/httpx::280a89a4::b07d4e8c",
+    "encode/httpx::05937f41::1b7f39eb",
+    "encode/httpx::5f2d6209::1d73150c",
+    "encode/httpx::9751f761::ad06741d",
+    "encode/httpx::31a7bb38::9751f761",
+    "encode/httpx::3ba5fe0d::e63b6594",
+    "encode/httpx::59df8190::7c9db49f",
+    "encode/httpx::e4241c61::59df8190",
+    "encode/httpx::c3585a5c::88e84314",
+    "encode/httpx::a54ecccd::c3585a5c",
+    "encode/httpx::adbcd0e0::a54ecccd",
+    "encode/httpx::e874351f::adbcd0e0"
+  ],
+  "errors": [],
+  "label_policy": {
+    "T1": "gold_structural",
+    "T2": "bronze_cochange_observational",
+    "T3": "bronze_static_proxy_NOT_failures",
+    "T4": "bronze_static_proxy"
+  },
+  "built_unix": 1786221686
+}

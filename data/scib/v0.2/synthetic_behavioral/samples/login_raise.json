@@ -1,0 +1,136 @@
+{
+  "sample_id": "synthetic/behavioral::login_raise",
+  "repo_id": "synthetic/behavioral/login_raise",
+  "parent_sha": "aa1634271b289d7d80ad955e9586fb45c2fb7d29",
+  "child_sha": "7fd4158d48cd93abb1dc03ea1fc0d2405028f4e6",
+  "timestamp_unix": 1786219126,
+  "changed_entities": [
+    {
+      "entity_id": "mod_b.py::module::mod_b",
+      "kind": "module",
+      "qualname": "mod_b",
+      "path": "mod_b.py"
+    },
+    {
+      "entity_id": "mod_b.py::file::mod_b.py",
+      "kind": "file",
+      "qualname": "mod_b.py",
+      "path": "mod_b.py"
+    },
+    {
+      "entity_id": "mod_b.py::function::mod_b.login",
+      "kind": "function",
+      "qualname": "mod_b.login",
+      "path": "mod_b.py"
+    }
+  ],
+  "changed_paths": [
+    "mod_b.py"
+  ],
+  "candidates": [
+    {
+      "entity_id": "mod_a.py::module::mod_a",
+      "kind": "module",
+      "qualname": "mod_a",
+      "path": "mod_a.py"
+    },
+    {
+      "entity_id": "mod_a.py::function::mod_a.authenticate",
+      "kind": "function",
+      "qualname": "mod_a.authenticate",
+      "path": "mod_a.py"
+    },
+    {
+      "entity_id": "mod_b.py::module::mod_b",
+      "kind": "module",
+      "qualname": "mod_b",
+      "path": "mod_b.py"
+    },
+    {
+      "entity_id": "mod_b.py::function::mod_b.login",
+      "kind": "function",
+      "qualname": "mod_b.login",
+      "path": "mod_b.py"
+    },
+    {
+      "entity_id": "test_b.py::module::test_b",
+      "kind": "module",
+      "qualname": "test_b",
+      "path": "test_b.py"
+    },
+    {
+      "entity_id": "test_b.py::test::test_b.test_login_ok",
+      "kind": "test",
+      "qualname": "test_b.test_login_ok",
+      "path": "test_b.py"
+    },
+    {
+      "entity_id": "test_b.py::test::test_b.test_control",
+      "kind": "test",
+      "qualname": "test_b.test_control",
+      "path": "test_b.py"
+    }
+  ],
+  "labels": [
+    {
+      "task": "T1",
+      "positives": [
+        "mod_a.py::function::mod_a.authenticate",
+        "mod_a.py::module::mod_a",
+        "mod_b.py::function::mod_b.login",
+        "mod_b.py::module::mod_b",
+        "test_b.py::module::test_b",
+        "test_b.py::test::test_b.test_control",
+        "test_b.py::test::test_b.test_login_ok"
+      ],
+      "negatives": [],
+      "tier": "gold",
+      "notes": null
+    },
+    {
+      "task": "T3",
+      "positives": [
+        "test_b.py::test::test_b.test_login_ok"
+      ],
+      "negatives": [
+        "test_b.py::test::test_b.test_control"
+      ],
+      "tier": "gold",
+      "notes": "synthetic_behavioral:login_raise; child pytest fails these tests"
+    },
+    {
+      "task": "T4",
+      "positives": [
+        "mod_b.py::function::mod_b.login"
+      ],
+      "negatives": [
+        "mod_a.py::file::mod_a.py",
+        "mod_a.py::function::mod_a.authenticate",
+        "mod_a.py::module::mod_a",
+        "mod_b.py::file::mod_b.py",
+        "mod_b.py::module::mod_b",
+        "test_b.py::file::test_b.py",
+        "test_b.py::module::test_b"
+      ],
+      "tier": "gold",
+      "notes": "from tests edges of failing tests"
+    }
+  ],
+  "feature_refs": {
+    "snapshot_dir": "data\\scib\\v0.2\\synthetic_behavioral\\snapshots\\login_raise",
+    "entity_table": "data\\scib\\v0.2\\synthetic_behavioral\\snapshots\\login_raise\\entities.parquet",
+    "edge_table": "data\\scib\\v0.2\\synthetic_behavioral\\snapshots\\login_raise\\edges.parquet",
+    "history_cutoff_sha": "aa1634271b289d7d80ad955e9586fb45c2fb7d29",
+    "extra": {}
+  },
+  "split_tags": {
+    "temporal_fold": "synthetic_behavioral_v02",
+    "repo_fold": "synthetic/login_raise",
+    "language": "python"
+  },
+  "schema_version": "scib-sample-v0.1",
+  "metadata": {
+    "label_track": "behavioral_gold",
+    "scenario": "login_raise"
+  }
+}

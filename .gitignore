@@ -1,0 +1,73 @@
+# --- environments / secrets ---
+.venv/
+.venv-*/
+venv/
+.env
+.env.*
+!.env.example
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg
+*.egg-info/
+.eggs/
+dist/
+build/
+pip-wheel-metadata/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+.nox/
+.hypothesis/
+*.joblib
+*.pkl
+*.pickle
+
+# --- project local / temp ---
+teardown.txt
+_validation_snapshot/
+.scia_snapshots/
+*.log
+tmp/
+temp/
+.cache/
+
+# --- subject data (clone / build locally) ---
+data/repos/
+data/fixtures/
+data/scib/**/snapshots/
+data/scib/**/pytest_cache/
+data/scib/**/fault_cache/
+data/scib/**/fault_cache_debug/
+*.parquet
+
+# --- experiment workdirs (keep experiments/results/*.json narrative tables) ---
+experiments/baselines/
+experiments/within_repo/
+experiments/systems/
+experiments/eval_runs/
+experiments/results/evidence_bundles/
+experiments/results/baselines_*.json
+
+# --- Node / VS Code extension local ---
+node_modules/
+vscode-scia/node_modules/
+*.vsix
+
+# --- OS / editors ---
+.DS_Store
+Thumbs.db
+Desktop.ini
+.idea/
+.vscode/
+*.swp
+*.swo
+*~

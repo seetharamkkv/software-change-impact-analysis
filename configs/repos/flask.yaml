@@ -1,0 +1,23 @@
+# SCIB A6 — second repository pin (cross-repo generalization)
+repo_id: pallets/flask
+clone_url: https://github.com/pallets/flask.git
+# From repo root:
+#   git clone https://github.com/pallets/flask.git data/repos/flask
+local_path: data/repos/flask
+
+language: python
+temporal_fold: flask_2022_2023
+commit_range:
+  since: "2022-01-01"
+  until: "2024-01-01"
+
+max_commits: 30
+min_files_changed: 1
+max_files_changed: 40
+require_production_py: true
+cochange_window: 5
+
+notes: >
+  Second corpus for cross-repo T2 evaluation against psf/requests.
+  v0.1 uses bronze T3/T4 static proxies; T2 observational co-change is the
+  primary cross-repo learning task. Flask package lives under src/flask/.

@@ -1,0 +1,188 @@
+{
+  "track": "behavioral_fault_injection",
+  "n_samples": 30,
+  "n_with_positive_t3": 26,
+  "n_positive_labels_total": 803,
+  "rows": [
+    {
+      "sample_id": "psf/requests::0e28c8f1::16b418b4",
+      "n_nodeids": 7,
+      "n_mapped": 31,
+      "skipped": false
+    },
+    {
+      "sample_id": "psf/requests::147c8511::6e5b15d5",
+      "n_nodeids": 7,
+      "n_mapped": 31,
+      "skipped": false
+    },
+    {
+      "sample_id": "psf/requests::16b418b4::4d394574",
+      "n_nodeids": 7,
+      "n_mapped": 31,
+      "skipped": false
+    },
+    {
+      "sample_id": "psf/requests::1dcf3b71::da9996fe",
+      "n_nodeids": 7,
+      "n_mapped": 31,
+      "skipped": false
+    },
+    {
+      "sample_id": "psf/requests::2c193bda::8112fcc7",
+      "n_nodeids": 11,
+      "n_mapped": 31,
+      "skipped": false
+    },
+    {
+      "sample_id": "psf/requests::2d551768::2a6f290b",
+      "n_nodeids": 24,
+      "n_mapped": 30,
+      "skipped": false
+    },
+    {
+      "sample_id": "psf/requests::2ecdb685::dfe46c1b",
+      "n_nodeids": 7,
+      "n_mapped": 31,
+      "skipped": false
+    },
+    {
+      "sample_id": "psf/requests::30222533::74ea7cf7",
+      "n_nodeids": 7,
+      "n_mapped": 31,
+      "skipped": false
+    },
+    {
+      "sample_id": "psf/requests::4d394574::bda7f017",
+      "n_nodeids": 7,
+      "n_mapped": 31,
+      "skipped": false
+    },
+    {
+      "sample_id": "psf/requests::51716c4e::87d63de8",
+      "n_nodeids": 7,
+      "n_mapped": 31,
+      "skipped": false
+    },
+    {
+      "sample_id": "psf/requests::60865f21::e36f3459",
+      "n_nodeids": 8,
+      "n_mapped": 31,
+      "skipped": false
+    },
+    {
+      "sample_id": "psf/requests::61c324da::16a17a3c",
+      "n_nodeids": 0,
+      "n_mapped": 0,
+      "skipped": true
+    },
+    {
+      "sample_id": "psf/requests::678fca84::e9fa2e2d",
+      "n_nodeids": 0,
+      "n_mapped": 0,
+      "skipped": true
+    },
+    {
+      "sample_id": "psf/requests::6e5b15d5::22db55a8",
+      "n_nodeids": 7,
+      "n_mapped": 31,
+      "skipped": false
+    },
+    {
+      "sample_id": "psf/requests::7104ad4b::c57f1f0c",
+      "n_nodeids": 7,
+      "n_mapped": 31,
+      "skipped": false
+    },
+    {
+      "sample_id": "psf/requests::73793ce4::0e28c8f1",
+      "n_nodeids": 0,
+      "n_mapped": 0,
+      "skipped": true
+    },
+    {
+      "sample_id": "psf/requests::74ea7cf7::147c8511",
+      "n_nodeids": 7,
+      "n_mapped": 31,
+      "skipped": false
+    },
+    {
+      "sample_id": "psf/requests::7f694b79::26bea1e4",
+      "n_nodeids": 7,
+      "n_mapped": 31,
+      "skipped": false
+    },
+    {
+      "sample_id": "psf/requests::87d63de8::f2629e9e",
+      "n_nodeids": 7,
+      "n_mapped": 31,
+      "skipped": false
+    },
+    {
+      "sample_id": "psf/requests::a5e7169e::210095fd",
+      "n_nodeids": 7,
+      "n_mapped": 30,
+      "skipped": false
+    },
+    {
+      "sample_id": "psf/requests::cb233a10::79f2ec3a",
+      "n_nodeids": 7,
+      "n_mapped": 30,
+      "skipped": false
+    },
+    {
+      "sample_id": "psf/requests::cdbc2e27::fecf3dc4",
+      "n_nodeids": 7,
+      "n_mapped": 31,
+      "skipped": false
+    },
+    {
+      "sample_id": "psf/requests::d3d50443::b639e66c",
+      "n_nodeids": 0,
+      "n_mapped": 0,
+      "skipped": true
+    },
+    {
+      "sample_id": "psf/requests::da9996fe::73793ce4",
+      "n_nodeids": 7,
+      "n_mapped": 31,
+      "skipped": false
+    },
+    {
+      "sample_id": "psf/requests::e90852d2::7f694b79",
+      "n_nodeids": 8,
+      "n_mapped": 31,
+      "skipped": false
+    },
+    {
+      "sample_id": "psf/requests::e9fa2e2d::d63e94f5",
+      "n_nodeids": 24,
+      "n_mapped": 31,
+      "skipped": false
+    },
+    {
+      "sample_id": "psf/requests::eb07385b::61c324da",
+      "n_nodeids": 7,
+      "n_mapped": 31,
+      "skipped": false
+    },
+    {
+      "sample_id": "psf/requests::ec78348c::e90852d2",
+      "n_nodeids": 7,
+      "n_mapped": 31,
+      "skipped": false
+    },
+    {
+      "sample_id": "psf/requests::f2629e9e::2ad18e0e",
+      "n_nodeids": 8,
+      "n_mapped": 31,
+      "skipped": false
+    },
+    {
+      "sample_id": "psf/requests::fecf3dc4::2ecdb685",
+      "n_nodeids": 7,
+      "n_mapped": 31,
+      "skipped": false
+    }
+  ]
+}

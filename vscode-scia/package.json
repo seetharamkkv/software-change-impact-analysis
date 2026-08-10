@@ -1,0 +1,41 @@
+{
+  "name": "scia",
+  "displayName": "SCIA: Software Change Impact Analysis",
+  "description": "Ranked change impact with scores, abstain, and structured evidence.",
+  "version": "0.1.0",
+  "publisher": "scia",
+  "engines": { "vscode": "^1.85.0" },
+  "categories": ["Other"],
+  "activationEvents": ["onCommand:scia.analyzeImpact"],
+  "main": "./extension.js",
+  "contributes": {
+    "commands": [
+      {
+        "command": "scia.analyzeImpact",
+        "title": "SCIA: Analyze Impact"
+      }
+    ],
+    "configuration": {
+      "title": "SCIA",
+      "properties": {
+        "scia.apiBaseUrl": {
+          "type": "string",
+          "default": "http://127.0.0.1:8080",
+          "description": "Base URL for the SCIA FastAPI server"
+        },
+        "scia.topK": {
+          "type": "number",
+          "default": 15,
+          "description": "Max ranked candidates per task"
+        },
+        "scia.apiToken": {
+          "type": "string",
+          "default": "",
+          "description": "Bearer token matching SCIA_API_TOKEN on the server (optional for local anonymous mode)"
+        }
+      }
+    }
+  },
+  "scripts": {},
+  "devDependencies": {}
+}

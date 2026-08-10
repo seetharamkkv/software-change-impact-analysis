@@ -1,0 +1,84 @@
+{
+  "benchmark": "SCIB",
+  "version": "0.2",
+  "status": "locked",
+  "corpora": [
+    {
+      "repo": "psf/requests",
+      "samples": 30,
+      "role": "core"
+    },
+    {
+      "repo": "pallets/flask",
+      "samples": 17,
+      "role": "core"
+    },
+    {
+      "repo": "encode/httpx",
+      "samples": 25,
+      "role": "core"
+    },
+    {
+      "repo": "pallets/click",
+      "samples": 17,
+      "role": "surprise_holdout"
+    },
+    {
+      "repo": "synthetic_behavioral",
+      "samples": 5,
+      "role": "behavioral_t3_sandbox"
+    }
+  ],
+  "headline": {
+    "within_repo_t2_requests_pr_auc": {
+      "B5_heuristic": 0.53,
+      "B6_logreg": 0.73,
+      "B7_gbdt": 0.64
+    },
+    "cross_repo_t2_logreg_pr_auc": {
+      "requests_to_flask": 0.11,
+      "flask_to_requests": 0.62,
+      "flask_to_httpx": 0.43,
+      "to_click_holdout_approx": [
+        0.07,
+        0.08
+      ]
+    },
+    "behavioral_t3_p_y1_given_k1_eq_0": {
+      "mutation_comparison": 0.0,
+      "requests_fault_injection": 0.4,
+      "synthetic_behavioral": 0.5
+    },
+    "seed_hygiene_logreg_pr_auc_delta": {
+      "flask": 0.043,
+      "requests": -0.105,
+      "httpx": 0.0
+    },
+    "systems_inc_over_cold_p50": {
+      "real_library_checkouts_range": [
+        0.04,
+        0.12
+      ],
+      "synth_10k": 0.005,
+      "synth_10k_cold_s": 257.0,
+      "synth_10k_inc_p50_s": 1.24
+    },
+    "evidence_faithfulness": {
+      "bundles": 50,
+      "auto_pass_rate": 1.0,
+      "structural_spotcheck_pass_rate": 1.0
+    },
+    "calibration_t2_requests_ece": {
+      "before": 0.35,
+      "after_isotonic": 0.24
+    }
+  },
+  "artifacts": {
+    "within_repo_t2": "experiments/results/within_repo_t2.json",
+    "cross_repo_t2": "experiments/results/cross_repo_t2.json",
+    "behavioral_t3": "experiments/results/behavioral_t3.json",
+    "seed_hygiene_metrics": "experiments/results/seed_hygiene_metrics.json",
+    "systems_latency": "experiments/results/systems_latency.json",
+    "evidence_faithfulness": "experiments/results/evidence_faithfulness.json"
+  }
+}

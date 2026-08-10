@@ -1,0 +1,144 @@
+{
+  "reproduce": "python -u scripts/run_systems_eval.py",
+  "real_and_synth10k": {
+    "runs": [
+      {
+        "label": "requests",
+        "repo": "data\\repos\\requests",
+        "n_py_files": 56,
+        "cold_entities": 1140,
+        "cold_edges": 6546,
+        "cold_index_s": 2.104831499993452,
+        "incremental_p50_s": 0.27571859999443404,
+        "incremental_p95_s": 0.2778934000089066,
+        "predict_p50_s": 3.015298799989978,
+        "predict_p95_s": 3.042243999996572,
+        "peak_tracemalloc_mb": 10.023945808410645,
+        "index_disk_mb": 0.11190605163574219,
+        "touched_path": "build/lib/requests/_internal_utils.py",
+        "inc_over_cold_p50": 0.13099319351467886
+      },
+      {
+        "label": "flask",
+        "repo": "data\\repos\\flask",
+        "n_py_files": 83,
+        "cold_entities": 1091,
+        "cold_edges": 22092,
+        "cold_index_s": 4.263272900003358,
+        "incremental_p50_s": 0.32848519999242853,
+        "incremental_p95_s": 0.34978679999767337,
+        "predict_p50_s": 4.782677499999409,
+        "predict_p95_s": 4.788675699994201,
+        "peak_tracemalloc_mb": 18.279001235961914,
+        "index_disk_mb": 0.11273860931396484,
+        "touched_path": "src/flask/app.py",
+        "inc_over_cold_p50": 0.07705000540598042
+      },
+      {
+        "label": "httpx",
+        "repo": "data\\repos\\httpx",
+        "n_py_files": 60,
+        "cold_entities": 1271,
+        "cold_edges": 2529,
+        "cold_index_s": 4.3067468000081135,
+        "incremental_p50_s": 0.31210760000976734,
+        "incremental_p95_s": 0.3146398999961093,
+        "predict_p50_s": 1.8672974000073737,
+        "predict_p95_s": 1.8910271000058856,
+        "peak_tracemalloc_mb": 9.228034973144531,
+        "index_disk_mb": 0.12102413177490234,
+        "touched_path": "httpx/_api.py",
+        "inc_over_cold_p50": 0.07246945653020033
+      },
+      {
+        "label": "click",
+        "repo": "data\\repos\\click",
+        "n_py_files": 78,
+        "cold_entities": 1471,
+        "cold_edges": 94664,
+        "cold_index_s": 6.857707099989057,
+        "incremental_p50_s": 0.4459738000005018,
+        "incremental_p95_s": 0.4594667999917874,
+        "predict_p50_s": 21.231375799994566,
+        "predict_p95_s": 21.31698210000468,
+        "peak_tracemalloc_mb": 33.51405620574951,
+        "index_disk_mb": 0.15181827545166016,
+        "touched_path": "src/click/_termui_impl.py",
+        "inc_over_cold_p50": 0.06503249460759464
+      },
+      {
+        "label": "synth_~10k",
+        "repo": "D:\\Programs\\conda\\conda_temp\\scia_e4_10k_wi4x44y6\\synth10k",
+        "n_py_files": 10002,
+        "cold_entities": 30005,
+        "cold_edges": 30004,
+        "cold_index_s": 243.91210149999824,
+        "incremental_p50_s": 4.592678700006218,
+        "incremental_p95_s": 4.621297999998205,
+        "predict_p50_s": 18.702809099995648,
+        "predict_p95_s": 18.868379099993035,
+        "peak_tracemalloc_mb": 39.40750598907471,
+        "index_disk_mb": 2.412670135498047,
+        "touched_path": "pkg/m00001.py",
+        "inc_over_cold_p50": 0.01882923672815902
+      }
+    ],
+    "bottleneck_notes": "Cold index dominated by full-tree parse + edge resolve. Incremental path reparses dirty files only; cost grows with dirty set and resolve_edges over the full entity table. Predict cost grows with frontier size (k-hop + tests) and history lookups. On real library repos (~hundreds\u2013thousands of .py files), incremental remains << cold when a single file is edited."
+  },
+  "synth_scale_sweep": {
+    "runs": [
+      {
+        "label": "synthetic_fixture",
+        "n_py_files": 3,
+        "cold_index_s": 0.275227599999198,
+        "cold_entities": 10,
+        "cold_edges": 11,
+        "incremental_p50_s": 0.08871640000143088,
+        "incremental_p95_s": 0.09064199999920675,
+        "predict_p50_s": 0.0837046000015107,
+        "predict_p95_s": 0.08543339999960153,
+        "peak_tracemalloc_mb": 1.3466262817382812,
+        "index_disk_mb": 0.008161544799804688
+      },
+      {
+        "label": "synth_~50",
+        "n_py_files": 50,
+        "cold_index_s": 1.4222706000000471,
+        "cold_entities": 155,
+        "cold_edges": 154,
+        "incremental_p50_s": 0.1016345000025467,
+        "incremental_p95_s": 0.10940190000110306,
+        "predict_p50_s": 0.10869040000034147,
+        "predict_p95_s": 0.12010130000271602,
+        "peak_tracemalloc_mb": 0.3478536605834961,
+        "index_disk_mb": 0.01937103271484375
+      },
+      {
+        "label": "synth_~200",
+        "n_py_files": 200,
+        "cold_index_s": 3.5313444000021263,
+        "cold_entities": 605,
+        "cold_edges": 604,
+        "incremental_p50_s": 0.13721609999993234,
+        "incremental_p95_s": 0.138423899999907,
+        "predict_p50_s": 0.3169514999972307,
+        "predict_p95_s": 0.3180901999985508,
+        "peak_tracemalloc_mb": 1.0405683517456055,
+        "index_disk_mb": 0.05420494079589844
+      },
+      {
+        "label": "synth_~1k",
+        "n_py_files": 1000,
+        "cold_index_s": 14.225651700002345,
+        "cold_entities": 3005,
+        "cold_edges": 3004,
+        "incremental_p50_s": 0.32708509999793023,
+        "incremental_p95_s": 0.33330470000146306,
+        "predict_p50_s": 0.9140842000015255,
+        "predict_p95_s": 0.9161922999992385,
+        "peak_tracemalloc_mb": 4.653841972351074,
+        "index_disk_mb": 0.2420501708984375
+      }
+    ]
+  }
+}

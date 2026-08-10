@@ -1,0 +1,34 @@
+{
+  "repo_id": "pallets/click",
+  "config": "configs\\repos\\click.yaml",
+  "n_requested": 17,
+  "n_built": 17,
+  "n_errors": 0,
+  "sample_ids": [
+    "pallets/click::73cfe126::471c20a5",
+    "pallets/click::cab9483a::15959d92",
+    "pallets/click::883feba5::a3277513",
+    "pallets/click::e4aceee8::f467dd3a",
+    "pallets/click::a1e5ff6d::08ecfd0e",
+    "pallets/click::d09ef712::8b48450d",
+    "pallets/click::b700cf61::27d12bd7",
+    "pallets/click::9da16695::b700cf61",
+    "pallets/click::cef43dec::21e35874",
+    "pallets/click::4c7399ea::1cb86096",
+    "pallets/click::dd6d1ce3::2fc486c8",
+    "pallets/click::ebcc7cbe::6fe4a8d6",
+    "pallets/click::72e78443::ebcc7cbe",
+    "pallets/click::a4763ef9::acc91bc4",
+    "pallets/click::c3eac6b8::19fdc850",
+    "pallets/click::567929f6::1e054e0c",
+    "pallets/click::49fe8fb9::d64eddae"
+  ],
+  "errors": [],
+  "label_policy": {
+    "T1": "gold_structural",
+    "T2": "bronze_cochange_observational",
+    "T3": "bronze_static_proxy_NOT_failures",
+    "T4": "bronze_static_proxy"
+  },
+  "built_unix": 1786224342
+}

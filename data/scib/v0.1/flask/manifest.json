@@ -1,0 +1,34 @@
+{
+  "repo_id": "pallets/flask",
+  "config": "configs\\repos\\flask.yaml",
+  "n_requested": 17,
+  "n_built": 17,
+  "n_errors": 0,
+  "sample_ids": [
+    "pallets/flask::b7c12905::438edcdf",
+    "pallets/flask::90967ccb::65271c10",
+    "pallets/flask::9e9acfb3::6a12b191",
+    "pallets/flask::0bc7356c::9532cba4",
+    "pallets/flask::f07fb2b6::0bc7356c",
+    "pallets/flask::5f407242::345f1844",
+    "pallets/flask::a4ea5df5::f139024b",
+    "pallets/flask::a18ae3d7::aa040c08",
+    "pallets/flask::78b42b9a::3a35977d",
+    "pallets/flask::3dc6db9d::cc66213e",
+    "pallets/flask::9c3deeee::0d8c8ba7",
+    "pallets/flask::02a08512::095651be",
+    "pallets/flask::900e1185::add53e19",
+    "pallets/flask::d7482cd7::9b44bf28",
+    "pallets/flask::5512a668::fac63037",
+    "pallets/flask::65b0eef3::b109b092",
+    "pallets/flask::2f5a2ab8::41aaaf7f"
+  ],
+  "errors": [],
+  "label_policy": {
+    "T1": "gold_structural",
+    "T2": "bronze_cochange_observational",
+    "T3": "bronze_static_proxy_NOT_failures",
+    "T4": "bronze_static_proxy"
+  },
+  "built_unix": 1786216207
+}

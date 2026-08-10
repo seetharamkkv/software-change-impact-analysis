@@ -1,0 +1,14 @@
+repo_id: pallets/click
+clone_url: https://github.com/pallets/click.git
+local_path: data/repos/click
+language: python
+temporal_fold: click_2022_2023
+commit_range:
+  since: "2019-01-01"
+  until: "2024-06-01"
+max_commits: 25
+min_files_changed: 1
+max_files_changed: 40
+require_production_py: true
+cochange_window: 5
+notes: SCIB E2 corpus for cross-repo T2.

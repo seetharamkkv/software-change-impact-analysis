@@ -1,0 +1,12 @@
+{
+  "track": "behavioral_gold",
+  "n": 5,
+  "sample_ids": [
+    "synthetic/behavioral::auth_invert",
+    "synthetic/behavioral::login_raise",
+    "synthetic/behavioral::wrong_return",
+    "synthetic/behavioral::helper_crash",
+    "synthetic/behavioral::multi_hop"
+  ],
+  "note": "Clean synthetic behavioral T3; not mutation-mapped"
+}

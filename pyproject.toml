@@ -1,0 +1,54 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "scia"
+version = "0.1.0"
+description = "Software Change Impact Analysis — temporally valid behavioral impact prediction"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "SCIA contributors" }]
+dependencies = [
+  "pydantic>=2.6",
+  "pyyaml>=6.0",
+  "numpy>=1.26",
+  "pandas>=2.1",
+  "pyarrow>=14.0",
+  "networkx>=3.2",
+  "scikit-learn>=1.4",
+  "tree-sitter>=0.21",
+  "tree-sitter-python>=0.21",
+]
+
+[project.optional-dependencies]
+dev = [
+  "pytest>=8.0",
+  "pytest-cov>=4.1",
+  "ruff>=0.3",
+  "httpx>=0.27",
+]
+serve = [
+  "fastapi>=0.110",
+  "uvicorn[standard]>=0.27",
+  "joblib>=1.3",
+]
+
+[project.scripts]
+scia-build-synthetic = "scia.bench.synthetic:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+norecursedirs = [".git", ".venv", "fixtures", "*.egg", "dist", "build"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]

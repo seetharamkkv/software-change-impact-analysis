@@ -1,0 +1,154 @@
+{
+  "sample_id": "synthetic/behavioral::multi_hop",
+  "repo_id": "synthetic/behavioral/multi_hop",
+  "parent_sha": "00c6d4d659864c8594ce78346b28de11bf191683",
+  "child_sha": "4a26710f2474d9740567cdd3c89ba3270519d44a",
+  "timestamp_unix": 1786219132,
+  "changed_entities": [
+    {
+      "entity_id": "a.py::module::a",
+      "kind": "module",
+      "qualname": "a",
+      "path": "a.py"
+    },
+    {
+      "entity_id": "a.py::file::a.py",
+      "kind": "file",
+      "qualname": "a.py",
+      "path": "a.py"
+    },
+    {
+      "entity_id": "a.py::function::a.seed",
+      "kind": "function",
+      "qualname": "a.seed",
+      "path": "a.py"
+    }
+  ],
+  "changed_paths": [
+    "a.py"
+  ],
+  "candidates": [
+    {
+      "entity_id": "a.py::module::a",
+      "kind": "module",
+      "qualname": "a",
+      "path": "a.py"
+    },
+    {
+      "entity_id": "a.py::function::a.seed",
+      "kind": "function",
+      "qualname": "a.seed",
+      "path": "a.py"
+    },
+    {
+      "entity_id": "b.py::module::b",
+      "kind": "module",
+      "qualname": "b",
+      "path": "b.py"
+    },
+    {
+      "entity_id": "b.py::function::b.mid",
+      "kind": "function",
+      "qualname": "b.mid",
+      "path": "b.py"
+    },
+    {
+      "entity_id": "c.py::module::c",
+      "kind": "module",
+      "qualname": "c",
+      "path": "c.py"
+    },
+    {
+      "entity_id": "c.py::function::c.pipe",
+      "kind": "function",
+      "qualname": "c.pipe",
+      "path": "c.py"
+    },
+    {
+      "entity_id": "test_pipe.py::module::test_pipe",
+      "kind": "module",
+      "qualname": "test_pipe",
+      "path": "test_pipe.py"
+    },
+    {
+      "entity_id": "test_pipe.py::test::test_pipe.test_pipeline",
+      "kind": "test",
+      "qualname": "test_pipe.test_pipeline",
+      "path": "test_pipe.py"
+    },
+    {
+      "entity_id": "test_pipe.py::test::test_pipe.test_control",
+      "kind": "test",
+      "qualname": "test_pipe.test_control",
+      "path": "test_pipe.py"
+    }
+  ],
+  "labels": [
+    {
+      "task": "T1",
+      "positives": [
+        "a.py::function::a.seed",
+        "a.py::module::a",
+        "b.py::function::b.mid",
+        "b.py::module::b",
+        "c.py::function::c.pipe",
+        "c.py::module::c",
+        "test_pipe.py::module::test_pipe"
+      ],
+      "negatives": [
+        "test_pipe.py::test::test_pipe.test_control",
+        "test_pipe.py::test::test_pipe.test_pipeline"
+      ],
+      "tier": "gold",
+      "notes": null
+    },
+    {
+      "task": "T3",
+      "positives": [
+        "test_pipe.py::test::test_pipe.test_pipeline"
+      ],
+      "negatives": [
+        "test_pipe.py::test::test_pipe.test_control"
+      ],
+      "tier": "gold",
+      "notes": "synthetic_behavioral:multi_hop; child pytest fails these tests"
+    },
+    {
+      "task": "T4",
+      "positives": [
+        "c.py::function::c.pipe"
+      ],
+      "negatives": [
+        "a.py::file::a.py",
+        "a.py::function::a.seed",
+        "a.py::module::a",
+        "b.py::file::b.py",
+        "b.py::function::b.mid",
+        "b.py::module::b",
+        "c.py::file::c.py",
+        "c.py::module::c",
+        "test_pipe.py::file::test_pipe.py",
+        "test_pipe.py::module::test_pipe"
+      ],
+      "tier": "gold",
+      "notes": "from tests edges of failing tests"
+    }
+  ],
+  "feature_refs": {
+    "snapshot_dir": "data\\scib\\v0.2\\synthetic_behavioral\\snapshots\\multi_hop",
+    "entity_table": "data\\scib\\v0.2\\synthetic_behavioral\\snapshots\\multi_hop\\entities.parquet",
+    "edge_table": "data\\scib\\v0.2\\synthetic_behavioral\\snapshots\\multi_hop\\edges.parquet",
+    "history_cutoff_sha": "00c6d4d659864c8594ce78346b28de11bf191683",
+    "extra": {}
+  },
+  "split_tags": {
+    "temporal_fold": "synthetic_behavioral_v02",
+    "repo_fold": "synthetic/multi_hop",
+    "language": "python"
+  },
+  "schema_version": "scib-sample-v0.1",
+  "metadata": {
+    "label_track": "behavioral_gold",
+    "scenario": "multi_hop"
+  }
+}

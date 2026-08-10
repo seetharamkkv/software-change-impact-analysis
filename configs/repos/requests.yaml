@@ -1,0 +1,26 @@
+# SCIB Phase A4 — first real repository pin
+repo_id: psf/requests
+clone_url: https://github.com/psf/requests.git
+# Local checkout path (full clone with history — see data/repos/README.md)
+# From repo root (Git Bash):
+#   mkdir -p data/repos
+#   git clone https://github.com/psf/requests.git data/repos/requests
+local_path: data/repos/requests
+
+language: python
+temporal_fold: requests_2022_2023
+commit_range:
+  # Narrow window for first slice; expand after label pipeline works
+  since: "2022-01-01"
+  until: "2024-01-01"
+
+max_commits: 30
+min_files_changed: 1
+max_files_changed: 40
+require_production_py: true
+cochange_window: 5
+
+notes: >
+  Preferred first real corpus for benchmark setup. v0.1 uses bronze static T3/T4 proxies
+  so the slice/schema/baselines can be exercised. Replace with CI@SHA (silver)
+  or pytest replay (gold) before claiming behavioral results. Audit pack: 25 samples.

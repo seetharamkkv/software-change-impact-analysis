@@ -1,0 +1,135 @@
+{
+  "sample_id": "synthetic::0c7cbab7::f42d3c56",
+  "repo_id": "synthetic/fixture",
+  "parent_sha": "0c7cbab72dd42720f7015c9402e40921daa698a7",
+  "child_sha": "f42d3c563a9d50c0b8919f33a112698aa66f7e91",
+  "timestamp_unix": 1640995200,
+  "changed_entities": [
+    {
+      "entity_id": "mod_a.py::module::mod_a",
+      "kind": "module",
+      "qualname": "mod_a",
+      "path": "mod_a.py"
+    },
+    {
+      "entity_id": "mod_a.py::file::mod_a.py",
+      "kind": "file",
+      "qualname": "mod_a.py",
+      "path": "mod_a.py"
+    },
+    {
+      "entity_id": "mod_a.py::function::mod_a.authenticate",
+      "kind": "function",
+      "qualname": "mod_a.authenticate",
+      "path": "mod_a.py"
+    }
+  ],
+  "changed_paths": [
+    "mod_a.py"
+  ],
+  "candidates": [
+    {
+      "entity_id": "mod_a.py::module::mod_a",
+      "kind": "module",
+      "qualname": "mod_a",
+      "path": "mod_a.py"
+    },
+    {
+      "entity_id": "mod_a.py::function::mod_a.authenticate",
+      "kind": "function",
+      "qualname": "mod_a.authenticate",
+      "path": "mod_a.py"
+    },
+    {
+      "entity_id": "mod_b.py::module::mod_b",
+      "kind": "module",
+      "qualname": "mod_b",
+      "path": "mod_b.py"
+    },
+    {
+      "entity_id": "mod_b.py::function::mod_b.login",
+      "kind": "function",
+      "qualname": "mod_b.login",
+      "path": "mod_b.py"
+    },
+    {
+      "entity_id": "test_b.py::module::test_b",
+      "kind": "module",
+      "qualname": "test_b",
+      "path": "test_b.py"
+    },
+    {
+      "entity_id": "test_b.py::test::test_b.test_login_ok",
+      "kind": "test",
+      "qualname": "test_b.test_login_ok",
+      "path": "test_b.py"
+    },
+    {
+      "entity_id": "test_b.py::test::test_b.test_always_passes",
+      "kind": "test",
+      "qualname": "test_b.test_always_passes",
+      "path": "test_b.py"
+    }
+  ],
+  "labels": [
+    {
+      "task": "T1",
+      "positives": [
+        "mod_a.py::function::mod_a.authenticate",
+        "mod_a.py::module::mod_a",
+        "mod_b.py::function::mod_b.login",
+        "mod_b.py::module::mod_b",
+        "test_b.py::module::test_b",
+        "test_b.py::test::test_b.test_always_passes",
+        "test_b.py::test::test_b.test_login_ok"
+      ],
+      "negatives": [],
+      "tier": "gold",
+      "notes": null
+    },
+    {
+      "task": "T3",
+      "positives": [
+        "test_b.py::test::test_b.test_login_ok"
+      ],
+      "negatives": [
+        "test_b.py::test::test_b.test_always_passes"
+      ],
+      "tier": "gold",
+      "notes": "Synthetic fixture: authenticate contract inverted"
+    },
+    {
+      "task": "T4",
+      "positives": [
+        "mod_b.py::function::mod_b.login"
+      ],
+      "negatives": [
+        "mod_a.py::function::mod_a.authenticate",
+        "mod_a.py::module::mod_a",
+        "mod_b.py::module::mod_b",
+        "test_b.py::module::test_b"
+      ],
+      "tier": "gold",
+      "notes": "Mapped from failing tests via tests edges at parent snapshot"
+    }
+  ],
+  "feature_refs": {
+    "snapshot_dir": "data/scib/v0.1/synthetic/snapshots/0c7cbab72dd4",
+    "entity_table": "data/scib/v0.1/synthetic/snapshots/0c7cbab72dd4/entities.parquet",
+    "edge_table": "data/scib/v0.1/synthetic/snapshots/0c7cbab72dd4/edges.parquet",
+    "history_cutoff_sha": "0c7cbab72dd42720f7015c9402e40921daa698a7",
+    "extra": {
+      "child_tree_hash": "e19bad3a359d6a74033dcadb3407744fde0ee240a688cf27ab70dcb27fd0a3bb",
+      "parent_tree_hash": "6b2b223cd533312d2008fa6bf43c58dfab6794aaddbc0b4729bc5d7cc4a282e9"
+    }
+  },
+  "split_tags": {
+    "temporal_fold": "fixture",
+    "repo_fold": "synthetic",
+    "language": "python"
+  },
+  "schema_version": "scib-sample-v0.1",
+  "metadata": {
+    "fixture": true
+  }
+}

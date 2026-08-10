@@ -1,0 +1,2806 @@
+{
+  "task": "T2",
+  "protocol": "temporal_split",
+  "reproduce": "python -u scripts/run_within_repo_eval.py",
+  "results": {
+    "datasets": {
+      "tasks": {
+        "T1": {
+          "all": {
+            "path": "experiments\\within_repo\\datasets\\all_T1.parquet",
+            "n_rows": 36922,
+            "n_samples": 48,
+            "n_pos": 25113,
+            "feature_cols": [
+              "cand_deg",
+              "cand_in_changed_paths",
+              "cochange_cond",
+              "cochange_count",
+              "cochange_recency_days",
+              "is_test",
+              "min_hops",
+              "n_changed_paths",
+              "n_seeds",
+              "n_tests_edges",
+              "path_churn",
+              "reachable_k1",
+              "reachable_k2",
+              "reachable_k3",
+              "same_dir",
+              "same_path",
+              "seed_max_deg",
+              "seed_overlap_name",
+              "tests_edge_to_seed"
+            ]
+          },
+          "synthetic": {
+            "path": "experiments\\within_repo\\datasets\\synthetic_T1.parquet",
+            "n_rows": 7,
+            "n_samples": 1,
+            "n_pos": 7,
+            "feature_cols": [
+              "cand_deg",
+              "cand_in_changed_paths",
+              "cochange_cond",
+              "cochange_count",
+              "cochange_recency_days",
+              "is_test",
+              "min_hops",
+              "n_changed_paths",
+              "n_seeds",
+              "n_tests_edges",
+              "path_churn",
+              "reachable_k1",
+              "reachable_k2",
+              "reachable_k3",
+              "same_dir",
+              "same_path",
+              "seed_max_deg",
+              "seed_overlap_name",
+              "tests_edge_to_seed"
+            ]
+          },
+          "requests": {
+            "path": "experiments\\within_repo\\datasets\\requests_T1.parquet",
+            "n_rows": 20537,
+            "n_samples": 30,
+            "n_pos": 16246,
+            "feature_cols": [
+              "cand_deg",
+              "cand_in_changed_paths",
+              "cochange_cond",
+              "cochange_count",
+              "cochange_recency_days",
+              "is_test",
+              "min_hops",
+              "n_changed_paths",
+              "n_seeds",
+              "n_tests_edges",
+              "path_churn",
+              "reachable_k1",
+              "reachable_k2",
+              "reachable_k3",
+              "same_dir",
+              "same_path",
+              "seed_max_deg",
+              "seed_overlap_name",
+              "tests_edge_to_seed"
+            ]
+          },
+          "flask": {
+            "path": "experiments\\within_repo\\datasets\\flask_T1.parquet",
+            "n_rows": 16378,
+            "n_samples": 17,
+            "n_pos": 8860,
+            "feature_cols": [
+              "cand_deg",
+              "cand_in_changed_paths",
+              "cochange_cond",
+              "cochange_count",
+              "cochange_recency_days",
+              "is_test",
+              "min_hops",
+              "n_changed_paths",
+              "n_seeds",
+              "n_tests_edges",
+              "path_churn",
+              "reachable_k1",
+              "reachable_k2",
+              "reachable_k3",
+              "same_dir",
+              "same_path",
+              "seed_max_deg",
+              "seed_overlap_name",
+              "tests_edge_to_seed"
+            ]
+          }
+        },
+        "T2": {
+          "all": {
+            "path": "experiments\\within_repo\\datasets\\all_T2.parquet",
+            "n_rows": 36915,
+            "n_samples": 47,
+            "n_pos": 5976,
+            "feature_cols": [
+              "cand_deg",
+              "cand_in_changed_paths",
+              "cochange_cond",
+              "cochange_count",
+              "cochange_recency_days",
+              "is_test",
+              "min_hops",
+              "n_changed_paths",
+              "n_seeds",
+              "n_tests_edges",
+              "path_churn",
+              "reachable_k1",
+              "reachable_k2",
+              "reachable_k3",
+              "same_dir",
+              "same_path",
+              "seed_max_deg",
+              "seed_overlap_name",
+              "tests_edge_to_seed"
+            ]
+          },
+          "requests": {
+            "path": "experiments\\within_repo\\datasets\\requests_T2.parquet",
+            "n_rows": 20537,
+            "n_samples": 30,
+            "n_pos": 4872,
+            "feature_cols": [
+              "cand_deg",
+              "cand_in_changed_paths",
+              "cochange_cond",
+              "cochange_count",
+              "cochange_recency_days",
+              "is_test",
+              "min_hops",
+              "n_changed_paths",
+              "n_seeds",
+              "n_tests_edges",
+              "path_churn",
+              "reachable_k1",
+              "reachable_k2",
+              "reachable_k3",
+              "same_dir",
+              "same_path",
+              "seed_max_deg",
+              "seed_overlap_name",
+              "tests_edge_to_seed"
+            ]
+          },
+          "flask": {
+            "path": "experiments\\within_repo\\datasets\\flask_T2.parquet",
+            "n_rows": 16378,
+            "n_samples": 17,
+            "n_pos": 1104,
+            "feature_cols": [
+              "cand_deg",
+              "cand_in_changed_paths",
+              "cochange_cond",
+              "cochange_count",
+              "cochange_recency_days",
+              "is_test",
+              "min_hops",
+              "n_changed_paths",
+              "n_seeds",
+              "n_tests_edges",
+              "path_churn",
+              "reachable_k1",
+              "reachable_k2",
+              "reachable_k3",
+              "same_dir",
+              "same_path",
+              "seed_max_deg",
+              "seed_overlap_name",
+              "tests_edge_to_seed"
+            ]
+          }
+        },
+        "T3": {
+          "all": {
+            "path": "experiments\\within_repo\\datasets\\all_T3.parquet",
+            "n_rows": 8746,
+            "n_samples": 48,
+            "n_pos": 391,
+            "feature_cols": [
+              "cand_deg",
+              "cand_in_changed_paths",
+              "cochange_cond",
+              "cochange_count",
+              "cochange_recency_days",
+              "is_test",
+              "min_hops",
+              "n_changed_paths",
+              "n_seeds",
+              "n_tests_edges",
+              "path_churn",
+              "reachable_k1",
+              "reachable_k2",
+              "reachable_k3",
+              "same_dir",
+              "same_path",
+              "seed_max_deg",
+              "seed_overlap_name",
+              "tests_edge_to_seed"
+            ]
+          },
+          "synthetic": {
+            "path": "experiments\\within_repo\\datasets\\synthetic_T3.parquet",
+            "n_rows": 2,
+            "n_samples": 1,
+            "n_pos": 1,
+            "feature_cols": [
+              "cand_deg",
+              "cand_in_changed_paths",
+              "cochange_cond",
+              "cochange_count",
+              "cochange_recency_days",
+              "is_test",
+              "min_hops",
+              "n_changed_paths",
+              "n_seeds",
+              "n_tests_edges",
+              "path_churn",
+              "reachable_k1",
+              "reachable_k2",
+              "reachable_k3",
+              "same_dir",
+              "same_path",
+              "seed_max_deg",
+              "seed_overlap_name",
+              "tests_edge_to_seed"
+            ]
+          },
+          "requests": {
+            "path": "experiments\\within_repo\\datasets\\requests_T3.parquet",
+            "n_rows": 1767,
+            "n_samples": 30,
+            "n_pos": 339,
+            "feature_cols": [
+              "cand_deg",
+              "cand_in_changed_paths",
+              "cochange_cond",
+              "cochange_count",
+              "cochange_recency_days",
+              "is_test",
+              "min_hops",
+              "n_changed_paths",
+              "n_seeds",
+              "n_tests_edges",
+              "path_churn",
+              "reachable_k1",
+              "reachable_k2",
+              "reachable_k3",
+              "same_dir",
+              "same_path",
+              "seed_max_deg",
+              "seed_overlap_name",
+              "tests_edge_to_seed"
+            ]
+          },
+          "flask": {
+            "path": "experiments\\within_repo\\datasets\\flask_T3.parquet",
+            "n_rows": 6977,
+            "n_samples": 17,
+            "n_pos": 51,
+            "feature_cols": [
+              "cand_deg",
+              "cand_in_changed_paths",
+              "cochange_cond",
+              "cochange_count",
+              "cochange_recency_days",
+              "is_test",
+              "min_hops",
+              "n_changed_paths",
+              "n_seeds",
+              "n_tests_edges",
+              "path_churn",
+              "reachable_k1",
+              "reachable_k2",
+              "reachable_k3",
+              "same_dir",
+              "same_path",
+              "seed_max_deg",
+              "seed_overlap_name",
+              "tests_edge_to_seed"
+            ]
+          }
+        }
+      },
+      "n_samples": 48,
+      "feature_groups": {
+        "full": [
+          "structure",
+          "history",
+          "test"
+        ],
+        "structure_only": [
+          "structure"
+        ],
+        "no_structure": [
+          "history",
+          "test"
+        ],
+        "no_history": [
+          "structure",
+          "test"
+        ],
+        "no_test": [
+          "structure",
+          "history"
+        ]
+      }
+    },
+    "runs": [
+      {
+        "task": "synthetic:T3",
+        "n_rows": 2,
+        "n_train_samples": 1,
+        "n_val_samples": 0,
+        "n_test_samples": 0,
+        "feature_cols": [
+          "cand_deg",
+          "cand_in_changed_paths",
+          "cochange_cond",
+          "cochange_count",
+          "cochange_recency_days",
+          "is_test",
+          "min_hops",
+          "n_changed_paths",
+          "n_seeds",
+          "n_tests_edges",
+          "path_churn",
+          "reachable_k1",
+          "reachable_k2",
+          "reachable_k3",
+          "same_dir",
+          "same_path",
+          "seed_max_deg",
+          "seed_overlap_name",
+          "tests_edge_to_seed"
+        ],
+        "metrics": [
+          {
+            "name": "B5_heuristic",
+            "task": "synthetic:T3",
+            "split": "train",
+            "n_samples": 1,
+            "mean_pr_auc": 0.5,
+            "mean_recall_at_3": 1.0,
+            "mean_recall_at_10": 1.0,
+            "mean_precision_at_3": 0.5
+          },
+          {
+            "name": "B6_logreg",
+            "task": "synthetic:T3",
+            "split": "train",
+            "n_samples": 1,
+            "mean_pr_auc": 0.5,
+            "mean_recall_at_3": 1.0,
+            "mean_recall_at_10": 1.0,
+            "mean_precision_at_3": 0.5
+          },
+          {
+            "name": "B7_gbdt",
+            "task": "synthetic:T3",
+            "split": "train",
+            "n_samples": 1,
+            "mean_pr_auc": 0.5,
+            "mean_recall_at_3": 1.0,
+            "mean_recall_at_10": 1.0,
+            "mean_precision_at_3": 0.5
+          }
+        ],
+        "calibration": {},
+        "abstention": {},
+        "risk_coverage": [],
+        "corpus": "synthetic",
+        "task_id": "T3",
+        "ablation": "full"
+      },
+      {
+        "task": "requests:T2",
+        "n_rows": 20537,
+        "n_train_samples": 18,
+        "n_val_samples": 6,
+        "n_test_samples": 6,
+        "feature_cols": [
+          "cand_deg",
+          "cand_in_changed_paths",
+          "cochange_cond",
+          "cochange_count",
+          "cochange_recency_days",
+          "is_test",
+          "min_hops",
+          "n_changed_paths",
+          "n_seeds",
+          "n_tests_edges",
+          "path_churn",
+          "reachable_k1",
+          "reachable_k2",
+          "reachable_k3",
+          "same_dir",
+          "same_path",
+          "seed_max_deg",
+          "seed_overlap_name",
+          "tests_edge_to_seed"
+        ],
+        "metrics": [
+          {
+            "name": "B5_heuristic",
+            "task": "requests:T2",
+            "split": "train",
+            "n_samples": 17,
+            "mean_pr_auc": 0.2554429685683419,
+            "mean_recall_at_3": 0.008329647648533098,
+            "mean_recall_at_10": 0.013874483685297104,
+            "mean_precision_at_3": 0.11764705882352941
+          },
+          {
+            "name": "B5_heuristic",
+            "task": "requests:T2",
+            "split": "val",
+            "n_samples": 6,
+            "mean_pr_auc": 0.36254580276815,
+            "mean_recall_at_3": 0.0,
+            "mean_recall_at_10": 0.003043660369972594,
+            "mean_precision_at_3": 0.0
+          },
+          {
+            "name": "B5_heuristic",
+            "task": "requests:T2",
+            "split": "test",
+            "n_samples": 6,
+            "mean_pr_auc": 0.5284485338305718,
+            "mean_recall_at_3": 0.0,
+            "mean_recall_at_10": 0.0013819789939192924,
+            "mean_precision_at_3": 0.0
+          },
+          {
+            "name": "B6_logreg",
+            "task": "requests:T2",
+            "split": "train",
+            "n_samples": 17,
+            "mean_pr_auc": 0.5683593514108694,
+            "mean_recall_at_3": 0.019540862888097688,
+            "mean_recall_at_10": 0.10153360729573722,
+            "mean_precision_at_3": 0.3333333333333333
+          },
+          {
+            "name": "B6_logreg",
+            "task": "requests:T2",
+            "split": "val",
+            "n_samples": 6,
+            "mean_pr_auc": 0.4515361487802821,
+            "mean_recall_at_3": 0.0018867924528301885,
+            "mean_recall_at_10": 0.00440251572327044,
+            "mean_precision_at_3": 0.16666666666666666
+          },
+          {
+            "name": "B6_logreg",
+            "task": "requests:T2",
+            "split": "test",
+            "n_samples": 6,
+            "mean_pr_auc": 0.7349426496119454,
+            "mean_recall_at_3": 0.0058748718885644835,
+            "mean_recall_at_10": 0.019331879366871724,
+            "mean_precision_at_3": 0.6666666666666666
+          },
+          {
+            "name": "B7_gbdt",
+            "task": "requests:T2",
+            "split": "train",
+            "n_samples": 17,
+            "mean_pr_auc": 0.9410872329245469,
+            "mean_recall_at_3": 0.13685546203534918,
+            "mean_recall_at_10": 0.3565116708367848,
+            "mean_precision_at_3": 0.9019607843137254
+          },
+          {
+            "name": "B7_gbdt_calibrated",
+            "task": "requests:T2",
+            "split": "val",
+            "n_samples": 6,
+            "mean_pr_auc": 0.5523065701374121,
+            "mean_recall_at_3": 0.00471814549694919,
+            "mean_recall_at_10": 0.03514817846411584,
+            "mean_precision_at_3": 0.4444444444444444
+          },
+          {
+            "name": "B7_gbdt_calibrated",
+            "task": "requests:T2",
+            "split": "test",
+            "n_samples": 6,
+            "mean_pr_auc": 0.6361833252728557,
+            "mean_recall_at_3": 0.006634795039997902,
+            "mean_recall_at_10": 0.024070198988714393,
+            "mean_precision_at_3": 0.7222222222222222
+          }
+        ],
+        "calibration": {
+          "raw": {
+            "brier": 0.34696270567770665,
+            "ece": 0.35212458056698154,
+            "n": 4116
+          },
+          "calibrated": {
+            "brier": 0.2703295179912929,
+            "ece": 0.24143998285561163,
+            "n": 4116
+          }
+        },
+        "abstention": {
+          "threshold": 0.86,
+          "coverage": 0.8401360544217688,
+          "risk": 0.37593984962406013,
+          "n_answered": 3458
+        },
+        "risk_coverage": [
+          {
+            "coverage": 0.1000971817298348,
+            "risk": 0.02669902912621359
+          },
+          {
+            "coverage": 0.14747327502429544,
+            "risk": 0.019769357495881382
+          },
+          {
+            "coverage": 0.19484936831875607,
+            "risk": 0.06359102244389027
+          },
+          {
+            "coverage": 0.2422254616132167,
+            "risk": 0.119358074222668
+          },
+          {
+            "coverage": 0.2893586005830904,
+            "risk": 0.12174643157010916
+          },
+          {
+            "coverage": 0.336734693877551,
+            "risk": 0.12337662337662338
+          },
+          {
+            "coverage": 0.38411078717201164,
+            "risk": 0.1935483870967742
+          },
+          {
+            "coverage": 0.4314868804664723,
+            "risk": 0.23704954954954954
+          },
+          {
+            "coverage": 0.47886297376093295,
+            "risk": 0.2780314561136479
+          },
+          {
+            "coverage": 0.5262390670553936,
+            "risk": 0.3231763619575254
+          },
+          {
+            "coverage": 0.5736151603498543,
+            "risk": 0.34815756035578144
+          },
+          {
+            "coverage": 0.6209912536443148,
+            "risk": 0.3333333333333333
+          },
+          {
+            "coverage": 0.6683673469387755,
+            "risk": 0.3435114503816794
+          },
+          {
+            "coverage": 0.7157434402332361,
+            "risk": 0.35369993211133743
+          },
+          {
+            "coverage": 0.7631195335276968,
+            "risk": 0.35466411970709966
+          },
+          {
+            "coverage": 0.8104956268221575,
+            "risk": 0.3839928057553957
+          },
+          {
+            "coverage": 0.857871720116618,
+            "risk": 0.37439818748229964
+          },
+          {
+            "coverage": 0.9052478134110787,
+            "risk": 0.3695652173913043
+          },
+          {
+            "coverage": 0.9526239067055393,
+            "risk": 0.36011221627135936
+          },
+          {
+            "coverage": 1.0,
+            "risk": 0.34839650145772594
+          }
+        ],
+        "corpus": "requests",
+        "task_id": "T2",
+        "ablation": "full"
+      },
+      {
+        "task": "requests:T2:structure_only",
+        "n_rows": 20537,
+        "n_train_samples": 18,
+        "n_val_samples": 6,
+        "n_test_samples": 6,
+        "feature_cols": [
+          "cand_deg",
+          "cand_in_changed_paths",
+          "min_hops",
+          "n_changed_paths",
+          "n_seeds",
+          "reachable_k1",
+          "reachable_k2",
+          "reachable_k3",
+          "same_dir",
+          "same_path",
+          "seed_max_deg",
+          "seed_overlap_name"
+        ],
+        "metrics": [
+          {
+            "name": "B5_heuristic",
+            "task": "requests:T2:structure_only",
+            "split": "train",
+            "n_samples": 17,
+            "mean_pr_auc": 0.2554429685683419,
+            "mean_recall_at_3": 0.008329647648533098,
+            "mean_recall_at_10": 0.013874483685297104,
+            "mean_precision_at_3": 0.11764705882352941
+          },
+          {
+            "name": "B5_heuristic",
+            "task": "requests:T2:structure_only",
+            "split": "val",
+            "n_samples": 6,
+            "mean_pr_auc": 0.36254580276815,
+            "mean_recall_at_3": 0.0,
+            "mean_recall_at_10": 0.003043660369972594,
+            "mean_precision_at_3": 0.0
+          },
+          {
+            "name": "B5_heuristic",
+            "task": "requests:T2:structure_only",
+            "split": "test",
+            "n_samples": 6,
+            "mean_pr_auc": 0.5284485338305718,
+            "mean_recall_at_3": 0.0,
+            "mean_recall_at_10": 0.0013819789939192924,
+            "mean_precision_at_3": 0.0
+          },
+          {
+            "name": "B6_logreg",
+            "task": "requests:T2:structure_only",
+            "split": "train",
+            "n_samples": 17,
+            "mean_pr_auc": 0.2976753262455694,
+            "mean_recall_at_3": 0.009527287114181413,
+            "mean_recall_at_10": 0.01718124845939503,
+            "mean_precision_at_3": 0.196078431372549
+          },
+          {
+            "name": "B6_logreg",
+            "task": "requests:T2:structure_only",
+            "split": "val",
+            "n_samples": 6,
+            "mean_pr_auc": 0.38596456230221116,
+            "mean_recall_at_3": 0.0018181818181818184,
+            "mean_recall_at_10": 0.006567191673574652,
+            "mean_precision_at_3": 0.16666666666666666
+          },
+          {
+            "name": "B6_logreg",
+            "task": "requests:T2:structure_only",
+            "split": "test",
+            "n_samples": 6,
+            "mean_pr_auc": 0.6652153966399692,
+            "mean_recall_at_3": 0.0032101397773039563,
+            "mean_recall_at_10": 0.011966889833536979,
+            "mean_precision_at_3": 0.3333333333333333
+          },
+          {
+            "name": "B7_gbdt",
+            "task": "requests:T2:structure_only",
+            "split": "train",
+            "n_samples": 17,
+            "mean_pr_auc": 0.4418418295978037,
+            "mean_recall_at_3": 0.0779491076195708,
+            "mean_recall_at_10": 0.18815091645704166,
+            "mean_precision_at_3": 0.5098039215686274
+          },
+          {
+            "name": "B7_gbdt_calibrated",
+            "task": "requests:T2:structure_only",
+            "split": "val",
+            "n_samples": 6,
+            "mean_pr_auc": 0.40416630696013334,
+            "mean_recall_at_3": 0.006737603044119002,
+            "mean_recall_at_10": 0.02090883185962973,
+            "mean_precision_at_3": 0.4444444444444444
+          },
+          {
+            "name": "B7_gbdt_calibrated",
+            "task": "requests:T2:structure_only",
+            "split": "test",
+            "n_samples": 6,
+            "mean_pr_auc": 0.6078558838726732,
+            "mean_recall_at_3": 0.0032101397773039563,
+            "mean_recall_at_10": 0.00991695763285101,
+            "mean_precision_at_3": 0.3333333333333333
+          }
+        ],
+        "calibration": {
+          "raw": {
+            "brier": 0.4252172305298238,
+            "ece": 0.4325370905195588,
+            "n": 4116
+          },
+          "calibrated": {
+            "brier": 0.2901480852596927,
+            "ece": 0.2696482180353162,
+            "n": 4116
+          }
+        },
+        "abstention": {
+          "threshold": 0.74,
+          "coverage": 0.5580660835762876,
+          "risk": 0.44318676534610363,
+          "n_answered": 2297
+        },
+        "risk_coverage": [
+          {
+            "coverage": 0.1000971817298348,
+            "risk": 0.09466019417475728
+          },
+          {
+            "coverage": 0.14747327502429544,
+            "risk": 0.06589785831960461
+          },
+          {
+            "coverage": 0.19484936831875607,
+            "risk": 0.07855361596009976
+          },
+          {
+            "coverage": 0.2422254616132167,
+            "risk": 0.08726178535606821
+          },
+          {
+            "coverage": 0.2893586005830904,
+            "risk": 0.19227539882451722
+          },
+          {
+            "coverage": 0.336734693877551,
+            "risk": 0.26695526695526695
+          },
+          {
+            "coverage": 0.38411078717201164,
+            "risk": 0.3415559772296015
+          },
+          {
+            "coverage": 0.4314868804664723,
+            "risk": 0.3975225225225225
+          },
+          {
+            "coverage": 0.47886297376093295,
+            "risk": 0.4241501775748351
+          },
+          {
+            "coverage": 0.5262390670553936,
+            "risk": 0.4298245614035088
+          },
+          {
+            "coverage": 0.5736151603498543,
+            "risk": 0.43964421855146124
+          },
+          {
+            "coverage": 0.6209912536443148,
+            "risk": 0.45461658841940533
+          },
+          {
+            "coverage": 0.6683673469387755,
+            "risk": 0.4514721919302072
+          },
+          {
+            "coverage": 0.7157434402332361,
+            "risk": 0.45723014256619143
+          },
+          {
+            "coverage": 0.7631195335276968,
+            "risk": 0.45558739255014324
+          },
+          {
+            "coverage": 0.8104956268221575,
+            "risk": 0.4661270983213429
+          },
+          {
+            "coverage": 0.857871720116618,
+            "risk": 0.4791843670348343
+          },
+          {
+            "coverage": 0.9052478134110787,
+            "risk": 0.5026838432635534
+          },
+          {
+            "coverage": 0.9526239067055393,
+            "risk": 0.5008926294312676
+          },
+          {
+            "coverage": 1.0,
+            "risk": 0.4800777453838678
+          }
+        ],
+        "corpus": "requests",
+        "task_id": "T2",
+        "ablation": "structure_only"
+      },
+      {
+        "task": "requests:T2:no_structure",
+        "n_rows": 20537,
+        "n_train_samples": 18,
+        "n_val_samples": 6,
+        "n_test_samples": 6,
+        "feature_cols": [
+          "cochange_cond",
+          "cochange_count",
+          "cochange_recency_days",
+          "is_test",
+          "n_tests_edges",
+          "path_churn",
+          "tests_edge_to_seed"
+        ],
+        "metrics": [
+          {
+            "name": "B5_heuristic",
+            "task": "requests:T2:no_structure",
+            "split": "train",
+            "n_samples": 17,
+            "mean_pr_auc": 0.2554429685683419,
+            "mean_recall_at_3": 0.008329647648533098,
+            "mean_recall_at_10": 0.013874483685297104,
+            "mean_precision_at_3": 0.11764705882352941
+          },
+          {
+            "name": "B5_heuristic",
+            "task": "requests:T2:no_structure",
+            "split": "val",
+            "n_samples": 6,
+            "mean_pr_auc": 0.36254580276815,
+            "mean_recall_at_3": 0.0,
+            "mean_recall_at_10": 0.003043660369972594,
+            "mean_precision_at_3": 0.0
+          },
+          {
+            "name": "B5_heuristic",
+            "task": "requests:T2:no_structure",
+            "split": "test",
+            "n_samples": 6,
+            "mean_pr_auc": 0.5284485338305718,
+            "mean_recall_at_3": 0.0,
+            "mean_recall_at_10": 0.0013819789939192924,
+            "mean_precision_at_3": 0.0
+          },
+          {
+            "name": "B6_logreg",
+            "task": "requests:T2:no_structure",
+            "split": "train",
+            "n_samples": 17,
+            "mean_pr_auc": 0.5592608395109818,
+            "mean_recall_at_3": 0.012763958577986548,
+            "mean_recall_at_10": 0.08774260702466105,
+            "mean_precision_at_3": 0.23529411764705882
+          },
+          {
+            "name": "B6_logreg",
+            "task": "requests:T2:no_structure",
+            "split": "val",
+            "n_samples": 6,
+            "mean_pr_auc": 0.4767775294145557,
+            "mean_recall_at_3": 0.0018867924528301885,
+            "mean_recall_at_10": 0.00440251572327044,
+            "mean_precision_at_3": 0.16666666666666666
+          },
+          {
+            "name": "B6_logreg",
+            "task": "requests:T2:no_structure",
+            "split": "test",
+            "n_samples": 6,
+            "mean_pr_auc": 0.6998909307778544,
+            "mean_recall_at_3": 0.0058748718885644835,
+            "mean_recall_at_10": 0.019321736864716447,
+            "mean_precision_at_3": 0.6666666666666666
+          },
+          {
+            "name": "B7_gbdt",
+            "task": "requests:T2:no_structure",
+            "split": "train",
+            "n_samples": 17,
+            "mean_pr_auc": 0.9999603229493158,
+            "mean_recall_at_3": 0.1956789914471139,
+            "mean_recall_at_10": 0.3565116708367848,
+            "mean_precision_at_3": 0.9215686274509803
+          },
+          {
+            "name": "B7_gbdt_calibrated",
+            "task": "requests:T2:no_structure",
+            "split": "val",
+            "n_samples": 6,
+            "mean_pr_auc": 0.5056030502649981,
+            "mean_recall_at_3": 0.005224731109917782,
+            "mean_recall_at_10": 0.03408243703305927,
+            "mean_precision_at_3": 0.5
+          },
+          {
+            "name": "B7_gbdt_calibrated",
+            "task": "requests:T2:no_structure",
+            "split": "test",
+            "n_samples": 6,
+            "mean_pr_auc": 0.6491993712914972,
+            "mean_recall_at_3": 0.007002832409946236,
+            "mean_recall_at_10": 0.023644585565011936,
+            "mean_precision_at_3": 0.7777777777777777
+          }
+        ],
+        "calibration": {
+          "raw": {
+            "brier": 0.3260910051387583,
+            "ece": 0.3466871319337302,
+            "n": 4116
+          },
+          "calibrated": {
+            "brier": 0.3089853446847592,
+            "ece": 0.30786431609044446,
+            "n": 4116
+          }
+        },
+        "abstention": {
+          "threshold": 0.8300000000000001,
+          "coverage": 0.8119533527696793,
+          "risk": 0.3710353081986834,
+          "n_answered": 3342
+        },
+        "risk_coverage": [
+          {
+            "coverage": 0.1000971817298348,
+            "risk": 0.10679611650485436
+          },
+          {
+            "coverage": 0.14747327502429544,
+            "risk": 0.171334431630972
+          },
+          {
+            "coverage": 0.19484936831875607,
+            "risk": 0.15586034912718205
+          },
+          {
+            "coverage": 0.2422254616132167,
+            "risk": 0.15947843530591777
+          },
+          {
+            "coverage": 0.2893586005830904,
+            "risk": 0.21158690176322417
+          },
+          {
+            "coverage": 0.336734693877551,
+            "risk": 0.27344877344877344
+          },
+          {
+            "coverage": 0.38411078717201164,
+            "risk": 0.3301707779886148
+          },
+          {
+            "coverage": 0.4314868804664723,
+            "risk": 0.32545045045045046
+          },
+          {
+            "coverage": 0.47886297376093295,
+            "risk": 0.3089802130898021
+          },
+          {
+            "coverage": 0.5262390670553936,
+            "risk": 0.34210526315789475
+          },
+          {
+            "coverage": 0.5736151603498543,
+            "risk": 0.3595933926302414
+          },
+          {
+            "coverage": 0.6209912536443148,
+            "risk": 0.3395931142410016
+          },
+          {
+            "coverage": 0.6683673469387755,
+            "risk": 0.3340603416939295
+          },
+          {
+            "coverage": 0.7157434402332361,
+            "risk": 0.3255261371350984
+          },
+          {
+            "coverage": 0.7631195335276968,
+            "risk": 0.34765998089780326
+          },
+          {
+            "coverage": 0.8104956268221575,
+            "risk": 0.37140287769784175
+          },
+          {
+            "coverage": 0.857871720116618,
+            "risk": 0.4047012177853299
+          },
+          {
+            "coverage": 0.9052478134110787,
+            "risk": 0.428341384863124
+          },
+          {
+            "coverage": 0.9526239067055393,
+            "risk": 0.41443509308849785
+          },
+          {
+            "coverage": 1.0,
+            "risk": 0.39625850340136054
+          }
+        ],
+        "corpus": "requests",
+        "task_id": "T2",
+        "ablation": "no_structure"
+      },
+      {
+        "task": "requests:T2:no_history",
+        "n_rows": 20537,
+        "n_train_samples": 18,
+        "n_val_samples": 6,
+        "n_test_samples": 6,
+        "feature_cols": [
+          "cand_deg",
+          "cand_in_changed_paths",
+          "is_test",
+          "min_hops",
+          "n_changed_paths",
+          "n_seeds",
+          "n_tests_edges",
+          "reachable_k1",
+          "reachable_k2",
+          "reachable_k3",
+          "same_dir",
+          "same_path",
+          "seed_max_deg",
+          "seed_overlap_name",
+          "tests_edge_to_seed"
+        ],
+        "metrics": [
+          {
+            "name": "B5_heuristic",
+            "task": "requests:T2:no_history",
+            "split": "train",
+            "n_samples": 17,
+            "mean_pr_auc": 0.2554429685683419,
+            "mean_recall_at_3": 0.008329647648533098,
+            "mean_recall_at_10": 0.013874483685297104,
+            "mean_precision_at_3": 0.11764705882352941
+          },
+          {
+            "name": "B5_heuristic",
+            "task": "requests:T2:no_history",
+            "split": "val",
+            "n_samples": 6,
+            "mean_pr_auc": 0.36254580276815,
+            "mean_recall_at_3": 0.0,
+            "mean_recall_at_10": 0.003043660369972594,
+            "mean_precision_at_3": 0.0
+          },
+          {
+            "name": "B5_heuristic",
+            "task": "requests:T2:no_history",
+            "split": "test",
+            "n_samples": 6,
+            "mean_pr_auc": 0.5284485338305718,
+            "mean_recall_at_3": 0.0,
+            "mean_recall_at_10": 0.0013819789939192924,
+            "mean_precision_at_3": 0.0
+          },
+          {
+            "name": "B6_logreg",
+            "task": "requests:T2:no_history",
+            "split": "train",
+            "n_samples": 17,
+            "mean_pr_auc": 0.3086302581699775,
+            "mean_recall_at_3": 0.009471060243871246,
+            "mean_recall_at_10": 0.029283836203286673,
+            "mean_precision_at_3": 0.23529411764705882
+          },
+          {
+            "name": "B6_logreg",
+            "task": "requests:T2:no_history",
+            "split": "val",
+            "n_samples": 6,
+            "mean_pr_auc": 0.40540600795866305,
+            "mean_recall_at_3": 0.0037049742710120064,
+            "mean_recall_at_10": 0.010463121783876502,
+            "mean_precision_at_3": 0.3333333333333333
+          },
+          {
+            "name": "B6_logreg",
+            "task": "requests:T2:no_history",
+            "split": "test",
+            "n_samples": 6,
+            "mean_pr_auc": 0.6953707336433238,
+            "mean_recall_at_3": 0.006063865273796001,
+            "mean_recall_at_10": 0.014978206368542246,
+            "mean_precision_at_3": 0.6666666666666666
+          },
+          {
+            "name": "B7_gbdt",
+            "task": "requests:T2:no_history",
+            "split": "train",
+            "n_samples": 17,
+            "mean_pr_auc": 0.46071576584437046,
+            "mean_recall_at_3": 0.08841510839784453,
+            "mean_recall_at_10": 0.1899120432046113,
+            "mean_precision_at_3": 0.47058823529411764
+          },
+          {
+            "name": "B7_gbdt_calibrated",
+            "task": "requests:T2:no_history",
+            "split": "val",
+            "n_samples": 6,
+            "mean_pr_auc": 0.40969064619327206,
+            "mean_recall_at_3": 0.00552548183199779,
+            "mean_recall_at_10": 0.0375754985262964,
+            "mean_precision_at_3": 0.3333333333333333
+          },
+          {
+            "name": "B7_gbdt_calibrated",
+            "task": "requests:T2:no_history",
+            "split": "test",
+            "n_samples": 6,
+            "mean_pr_auc": 0.6450077042937086,
+            "mean_recall_at_3": 0.0032101397773039563,
+            "mean_recall_at_10": 0.00938447626969872,
+            "mean_precision_at_3": 0.3333333333333333
+          }
+        ],
+        "calibration": {
+          "raw": {
+            "brier": 0.42312030924077965,
+            "ece": 0.4144382799837987,
+            "n": 4116
+          },
+          "calibrated": {
+            "brier": 0.2804103866803475,
+            "ece": 0.27381278744439297,
+            "n": 4116
+          }
+        },
+        "abstention": {
+          "threshold": 0.73,
+          "coverage": 0.641156462585034,
+          "risk": 0.469117089806745,
+          "n_answered": 2639
+        },
+        "risk_coverage": [
+          {
+            "coverage": 0.1000971817298348,
+            "risk": 0.009708737864077669
+          },
+          {
+            "coverage": 0.14747327502429544,
+            "risk": 0.006589785831960461
+          },
+          {
+            "coverage": 0.19484936831875607,
+            "risk": 0.034912718204488775
+          },
+          {
+            "coverage": 0.2422254616132167,
+            "risk": 0.07622868605817452
+          },
+          {
+            "coverage": 0.2893586005830904,
+            "risk": 0.08984047019311503
+          },
+          {
+            "coverage": 0.336734693877551,
+            "risk": 0.1341991341991342
+          },
+          {
+            "coverage": 0.38411078717201164,
+            "risk": 0.22454142947501582
+          },
+          {
+            "coverage": 0.4314868804664723,
+            "risk": 0.2916666666666667
+          },
+          {
+            "coverage": 0.47886297376093295,
+            "risk": 0.35819381024860475
+          },
+          {
+            "coverage": 0.5262390670553936,
+            "risk": 0.4113573407202216
+          },
+          {
+            "coverage": 0.5736151603498543,
+            "risk": 0.45743329097839897
+          },
+          {
+            "coverage": 0.6209912536443148,
+            "risk": 0.47300469483568075
+          },
+          {
+            "coverage": 0.6683673469387755,
+            "risk": 0.4631043256997455
+          },
+          {
+            "coverage": 0.7157434402332361,
+            "risk": 0.4545145960624576
+          },
+          {
+            "coverage": 0.7631195335276968,
+            "risk": 0.44667303406558423
+          },
+          {
+            "coverage": 0.8104956268221575,
+            "risk": 0.4685251798561151
+          },
+          {
+            "coverage": 0.857871720116618,
+            "risk": 0.4854148966298499
+          },
+          {
+            "coverage": 0.9052478134110787,
+            "risk": 0.5120772946859904
+          },
+          {
+            "coverage": 0.9526239067055393,
+            "risk": 0.5036980362152512
+          },
+          {
+            "coverage": 1.0,
+            "risk": 0.4800777453838678
+          }
+        ],
+        "corpus": "requests",
+        "task_id": "T2",
+        "ablation": "no_history"
+      },
+      {
+        "task": "requests:T2:no_test",
+        "n_rows": 20537,
+        "n_train_samples": 18,
+        "n_val_samples": 6,
+        "n_test_samples": 6,
+        "feature_cols": [
+          "cand_deg",
+          "cand_in_changed_paths",
+          "cochange_cond",
+          "cochange_count",
+          "cochange_recency_days",
+          "min_hops",
+          "n_changed_paths",
+          "n_seeds",
+          "path_churn",
+          "reachable_k1",
+          "reachable_k2",
+          "reachable_k3",
+          "same_dir",
+          "same_path",
+          "seed_max_deg",
+          "seed_overlap_name"
+        ],
+        "metrics": [
+          {
+            "name": "B5_heuristic",
+            "task": "requests:T2:no_test",
+            "split": "train",
+            "n_samples": 17,
+            "mean_pr_auc": 0.2554429685683419,
+            "mean_recall_at_3": 0.008329647648533098,
+            "mean_recall_at_10": 0.013874483685297104,
+            "mean_precision_at_3": 0.11764705882352941
+          },
+          {
+            "name": "B5_heuristic",
+            "task": "requests:T2:no_test",
+            "split": "val",
+            "n_samples": 6,
+            "mean_pr_auc": 0.36254580276815,
+            "mean_recall_at_3": 0.0,
+            "mean_recall_at_10": 0.003043660369972594,
+            "mean_precision_at_3": 0.0
+          },
+          {
+            "name": "B5_heuristic",
+            "task": "requests:T2:no_test",
+            "split": "test",
+            "n_samples": 6,
+            "mean_pr_auc": 0.5284485338305718,
+            "mean_recall_at_3": 0.0,
+            "mean_recall_at_10": 0.0013819789939192924,
+            "mean_precision_at_3": 0.0
+          },
+          {
+            "name": "B6_logreg",
+            "task": "requests:T2:no_test",
+            "split": "train",
+            "n_samples": 17,
+            "mean_pr_auc": 0.6496977809157137,
+            "mean_recall_at_3": 0.06473694131947023,
+            "mean_recall_at_10": 0.1792133458578287,
+            "mean_precision_at_3": 0.5098039215686274
+          },
+          {
+            "name": "B6_logreg",
+            "task": "requests:T2:no_test",
+            "split": "val",
+            "n_samples": 6,
+            "mean_pr_auc": 0.45724547465373716,
+            "mean_recall_at_3": 0.0,
+            "mean_recall_at_10": 0.0,
+            "mean_precision_at_3": 0.0
+          },
+          {
+            "name": "B6_logreg",
+            "task": "requests:T2:no_test",
+            "split": "test",
+            "n_samples": 6,
+            "mean_pr_auc": 0.7348001059863035,
+            "mean_recall_at_3": 0.0058748718885644835,
+            "mean_recall_at_10": 0.020919180954173316,
+            "mean_precision_at_3": 0.6666666666666666
+          },
+          {
+            "name": "B7_gbdt",
+            "task": "requests:T2:no_test",
+            "split": "train",
+            "n_samples": 17,
+            "mean_pr_auc": 0.941363749406288,
+            "mean_recall_at_3": 0.13685546203534918,
+            "mean_recall_at_10": 0.2976881414250201,
+            "mean_precision_at_3": 0.9019607843137254
+          },
+          {
+            "name": "B7_gbdt_calibrated",
+            "task": "requests:T2:no_test",
+            "split": "val",
+            "n_samples": 6,
+            "mean_pr_auc": 0.5465234721488043,
+            "mean_recall_at_3": 0.0024928530588907948,
+            "mean_recall_at_10": 0.027804459691252142,
+            "mean_precision_at_3": 0.2222222222222222
+          },
+          {
+            "name": "B7_gbdt_calibrated",
+            "task": "requests:T2:no_test",
+            "split": "test",
+            "n_samples": 6,
+            "mean_pr_auc": 0.6789521845346651,
+            "mean_recall_at_3": 0.003742621140456246,
+            "mean_recall_at_10": 0.015429800397639956,
+            "mean_precision_at_3": 0.3888888888888889
+          }
+        ],
+        "calibration": {
+          "raw": {
+            "brier": 0.3401404645502507,
+            "ece": 0.34943753199078376,
+            "n": 4116
+          },
+          "calibrated": {
+            "brier": 0.27312597665503363,
+            "ece": 0.2605697180525307,
+            "n": 4116
+          }
+        },
+        "abstention": {
+          "threshold": 0.8400000000000001,
+          "coverage": 0.5291545189504373,
+          "risk": 0.3484848484848485,
+          "n_answered": 2178
+        },
+        "risk_coverage": [
+          {
+            "coverage": 0.1000971817298348,
+            "risk": 0.06310679611650485
+          },
+          {
+            "coverage": 0.14747327502429544,
+            "risk": 0.042833607907743
+          },
+          {
+            "coverage": 0.19484936831875607,
+            "risk": 0.032418952618453865
+          },
+          {
+            "coverage": 0.2422254616132167,
+            "risk": 0.04212637913741224
+          },
+          {
+            "coverage": 0.2893586005830904,
+            "risk": 0.11838790931989925
+          },
+          {
+            "coverage": 0.336734693877551,
+            "risk": 0.20202020202020202
+          },
+          {
+            "coverage": 0.38411078717201164,
+            "risk": 0.29854522454142945
+          },
+          {
+            "coverage": 0.4314868804664723,
+            "risk": 0.32038288288288286
+          },
+          {
+            "coverage": 0.47886297376093295,
+            "risk": 0.31709791983764585
+          },
+          {
+            "coverage": 0.5262390670553936,
+            "risk": 0.34533702677746997
+          },
+          {
+            "coverage": 0.5736151603498543,
+            "risk": 0.3549343498517577
+          },
+          {
+            "coverage": 0.6209912536443148,
+            "risk": 0.3317683881064163
+          },
+          {
+            "coverage": 0.6683673469387755,
+            "risk": 0.31915667030170847
+          },
+          {
+            "coverage": 0.7157434402332361,
+            "risk": 0.35505770536320436
+          },
+          {
+            "coverage": 0.7631195335276968,
+            "risk": 0.38013371537726837
+          },
+          {
+            "coverage": 0.8104956268221575,
+            "risk": 0.38609112709832133
+          },
+          {
+            "coverage": 0.857871720116618,
+            "risk": 0.37043330501274424
+          },
+          {
+            "coverage": 0.9052478134110787,
+            "risk": 0.36178207192699946
+          },
+          {
+            "coverage": 0.9526239067055393,
+            "risk": 0.3494006630961489
+          },
+          {
+            "coverage": 1.0,
+            "risk": 0.3425655976676385
+          }
+        ],
+        "corpus": "requests",
+        "task_id": "T2",
+        "ablation": "no_test"
+      },
+      {
+        "task": "requests:T3",
+        "n_rows": 1767,
+        "n_train_samples": 18,
+        "n_val_samples": 6,
+        "n_test_samples": 6,
+        "feature_cols": [
+          "cand_deg",
+          "cand_in_changed_paths",
+          "cochange_cond",
+          "cochange_count",
+          "cochange_recency_days",
+          "is_test",
+          "min_hops",
+          "n_changed_paths",
+          "n_seeds",
+          "n_tests_edges",
+          "path_churn",
+          "reachable_k1",
+          "reachable_k2",
+          "reachable_k3",
+          "same_dir",
+          "same_path",
+          "seed_max_deg",
+          "seed_overlap_name",
+          "tests_edge_to_seed"
+        ],
+        "metrics": [
+          {
+            "name": "B5_heuristic",
+            "task": "requests:T3",
+            "split": "train",
+            "n_samples": 9,
+            "mean_pr_auc": 0.9728665970045279,
+            "mean_recall_at_3": 0.23508554937126366,
+            "mean_recall_at_10": 0.6082938225795369,
+            "mean_precision_at_3": 0.8888888888888888
+          },
+          {
+            "name": "B5_heuristic",
+            "task": "requests:T3",
+            "split": "val",
+            "n_samples": 3,
+            "mean_pr_auc": 1.0,
+            "mean_recall_at_3": 0.3061224489795918,
+            "mean_recall_at_10": 0.7346938775510203,
+            "mean_precision_at_3": 1.0
+          },
+          {
+            "name": "B5_heuristic",
+            "task": "requests:T3",
+            "split": "test",
+            "n_samples": 3,
+            "mean_pr_auc": 1.0,
+            "mean_recall_at_3": 0.11442006269592475,
+            "mean_recall_at_10": 0.3814002089864159,
+            "mean_precision_at_3": 1.0
+          },
+          {
+            "name": "B6_logreg",
+            "task": "requests:T3",
+            "split": "train",
+            "n_samples": 9,
+            "mean_pr_auc": 1.0,
+            "mean_recall_at_3": 0.2502370645227787,
+            "mean_recall_at_10": 0.6436473579330723,
+            "mean_precision_at_3": 1.0
+          },
+          {
+            "name": "B6_logreg",
+            "task": "requests:T3",
+            "split": "val",
+            "n_samples": 3,
+            "mean_pr_auc": 1.0,
+            "mean_recall_at_3": 0.3061224489795918,
+            "mean_recall_at_10": 0.7346938775510203,
+            "mean_precision_at_3": 1.0
+          },
+          {
+            "name": "B6_logreg",
+            "task": "requests:T3",
+            "split": "test",
+            "n_samples": 3,
+            "mean_pr_auc": 1.0,
+            "mean_recall_at_3": 0.11442006269592475,
+            "mean_recall_at_10": 0.3814002089864159,
+            "mean_precision_at_3": 1.0
+          },
+          {
+            "name": "B7_gbdt",
+            "task": "requests:T3",
+            "split": "train",
+            "n_samples": 9,
+            "mean_pr_auc": 1.0,
+            "mean_recall_at_3": 0.2502370645227787,
+            "mean_recall_at_10": 0.6436473579330723,
+            "mean_precision_at_3": 1.0
+          },
+          {
+            "name": "B7_gbdt_calibrated",
+            "task": "requests:T3",
+            "split": "val",
+            "n_samples": 3,
+            "mean_pr_auc": 1.0,
+            "mean_recall_at_3": 0.3061224489795918,
+            "mean_recall_at_10": 0.7346938775510203,
+            "mean_precision_at_3": 1.0
+          },
+          {
+            "name": "B7_gbdt_calibrated",
+            "task": "requests:T3",
+            "split": "test",
+            "n_samples": 3,
+            "mean_pr_auc": 1.0,
+            "mean_recall_at_3": 0.11442006269592475,
+            "mean_recall_at_10": 0.3814002089864159,
+            "mean_precision_at_3": 1.0
+          }
+        ],
+        "calibration": {
+          "raw": {
+            "brier": 0.28341745746012637,
+            "ece": 0.30069224364920943,
+            "n": 354
+          },
+          "calibrated": {
+            "brier": 0.2827638262841428,
+            "ece": 0.2992490700649817,
+            "n": 354
+          }
+        },
+        "abstention": {
+          "threshold": 0.96,
+          "coverage": 0.7937853107344632,
+          "risk": 0.2099644128113879,
+          "n_answered": 281
+        },
+        "risk_coverage": [
+          {
+            "coverage": 0.09887005649717515,
+            "risk": 0.2857142857142857
+          },
+          {
+            "coverage": 0.14689265536723164,
+            "risk": 0.19230769230769232
+          },
+          {
+            "coverage": 0.19491525423728814,
+            "risk": 0.21739130434782608
+          },
+          {
+            "coverage": 0.24293785310734464,
+            "risk": 0.23255813953488372
+          },
+          {
+            "coverage": 0.288135593220339,
+            "risk": 0.29411764705882354
+          },
+          {
+            "coverage": 0.3361581920903955,
+            "risk": 0.3025210084033613
+          },
+          {
+            "coverage": 0.384180790960452,
+            "risk": 0.33088235294117646
+          },
+          {
+            "coverage": 0.4322033898305085,
+            "risk": 0.29411764705882354
+          },
+          {
+            "coverage": 0.480225988700565,
+            "risk": 0.2647058823529412
+          },
+          {
+            "coverage": 0.5254237288135594,
+            "risk": 0.25806451612903225
+          },
+          {
+            "coverage": 0.5734463276836158,
+            "risk": 0.23645320197044334
+          },
+          {
+            "coverage": 0.6214689265536724,
+            "risk": 0.23636363636363636
+          },
+          {
+            "coverage": 0.6694915254237288,
+            "risk": 0.2489451476793249
+          },
+          {
+            "coverage": 0.7146892655367232,
+            "risk": 0.233201581027668
+          },
+          {
+            "coverage": 0.7627118644067796,
+            "risk": 0.21851851851851853
+          },
+          {
+            "coverage": 0.8107344632768362,
+            "risk": 0.2264808362369338
+          },
+          {
+            "coverage": 0.8587570621468926,
+            "risk": 0.26973684210526316
+          },
+          {
+            "coverage": 0.903954802259887,
+            "risk": 0.30625
+          },
+          {
+            "coverage": 0.9519774011299436,
+            "risk": 0.3056379821958457
+          },
+          {
+            "coverage": 1.0,
+            "risk": 0.2909604519774011
+          }
+        ],
+        "corpus": "requests",
+        "task_id": "T3",
+        "ablation": "full"
+      },
+      {
+        "task": "requests:T3:structure_only",
+        "n_rows": 1767,
+        "n_train_samples": 18,
+        "n_val_samples": 6,
+        "n_test_samples": 6,
+        "feature_cols": [
+          "cand_deg",
+          "cand_in_changed_paths",
+          "min_hops",
+          "n_changed_paths",
+          "n_seeds",
+          "reachable_k1",
+          "reachable_k2",
+          "reachable_k3",
+          "same_dir",
+          "same_path",
+          "seed_max_deg",
+          "seed_overlap_name"
+        ],
+        "metrics": [
+          {
+            "name": "B5_heuristic",
+            "task": "requests:T3:structure_only",
+            "split": "train",
+            "n_samples": 9,
+            "mean_pr_auc": 0.9728665970045279,
+            "mean_recall_at_3": 0.23508554937126366,
+            "mean_recall_at_10": 0.6082938225795369,
+            "mean_precision_at_3": 0.8888888888888888
+          },
+          {
+            "name": "B5_heuristic",
+            "task": "requests:T3:structure_only",
+            "split": "val",
+            "n_samples": 3,
+            "mean_pr_auc": 1.0,
+            "mean_recall_at_3": 0.3061224489795918,
+            "mean_recall_at_10": 0.7346938775510203,
+            "mean_precision_at_3": 1.0
+          },
+          {
+            "name": "B5_heuristic",
+            "task": "requests:T3:structure_only",
+            "split": "test",
+            "n_samples": 3,
+            "mean_pr_auc": 1.0,
+            "mean_recall_at_3": 0.11442006269592475,
+            "mean_recall_at_10": 0.3814002089864159,
+            "mean_precision_at_3": 1.0
+          },
+          {
+            "name": "B6_logreg",
+            "task": "requests:T3:structure_only",
+            "split": "train",
+            "n_samples": 9,
+            "mean_pr_auc": 1.0,
+            "mean_recall_at_3": 0.2502370645227787,
+            "mean_recall_at_10": 0.6436473579330723,
+            "mean_precision_at_3": 1.0
+          },
+          {
+            "name": "B6_logreg",
+            "task": "requests:T3:structure_only",
+            "split": "val",
+            "n_samples": 3,
+            "mean_pr_auc": 1.0,
+            "mean_recall_at_3": 0.3061224489795918,
+            "mean_recall_at_10": 0.7346938775510203,
+            "mean_precision_at_3": 1.0
+          },
+          {
+            "name": "B6_logreg",
+            "task": "requests:T3:structure_only",
+            "split": "test",
+            "n_samples": 3,
+            "mean_pr_auc": 1.0,
+            "mean_recall_at_3": 0.11442006269592475,
+            "mean_recall_at_10": 0.3814002089864159,
+            "mean_precision_at_3": 1.0
+          },
+          {
+            "name": "B7_gbdt",
+            "task": "requests:T3:structure_only",
+            "split": "train",
+            "n_samples": 9,
+            "mean_pr_auc": 0.9942528735632182,
+            "mean_recall_at_3": 0.2482168625025768,
+            "mean_recall_at_10": 0.6416271559128702,
+            "mean_precision_at_3": 0.9629629629629629
+          },
+          {
+            "name": "B7_gbdt_calibrated",
+            "task": "requests:T3:structure_only",
+            "split": "val",
+            "n_samples": 3,
+            "mean_pr_auc": 1.0,
+            "mean_recall_at_3": 0.3061224489795918,
+            "mean_recall_at_10": 0.7346938775510203,
+            "mean_precision_at_3": 1.0
+          },
+          {
+            "name": "B7_gbdt_calibrated",
+            "task": "requests:T3:structure_only",
+            "split": "test",
+            "n_samples": 3,
+            "mean_pr_auc": 1.0,
+            "mean_recall_at_3": 0.11442006269592475,
+            "mean_recall_at_10": 0.3814002089864159,
+            "mean_precision_at_3": 1.0
+          }
+        ],
+        "calibration": {
+          "raw": {
+            "brier": 0.25157238796080683,
+            "ece": 0.2544176776824374,
+            "n": 354
+          },
+          "calibrated": {
+            "brier": 0.24917082915298028,
+            "ece": 0.2532077457499013,
+            "n": 354
+          }
+        },
+        "abstention": {
+          "threshold": 0.99,
+          "coverage": 0.8418079096045198,
+          "risk": 0.21140939597315436,
+          "n_answered": 298
+        },
+        "risk_coverage": [
+          {
+            "coverage": 0.09887005649717515,
+            "risk": 0.0
+          },
+          {
+            "coverage": 0.14689265536723164,
+            "risk": 0.0
+          },
+          {
+            "coverage": 0.19491525423728814,
+            "risk": 0.043478260869565216
+          },
+          {
+            "coverage": 0.24293785310734464,
+            "risk": 0.03488372093023256
+          },
+          {
+            "coverage": 0.288135593220339,
+            "risk": 0.029411764705882353
+          },
+          {
+            "coverage": 0.3361581920903955,
+            "risk": 0.025210084033613446
+          },
+          {
+            "coverage": 0.384180790960452,
+            "risk": 0.022058823529411766
+          },
+          {
+            "coverage": 0.4322033898305085,
+            "risk": 0.0196078431372549
+          },
+          {
+            "coverage": 0.480225988700565,
+            "risk": 0.01764705882352941
+          },
+          {
+            "coverage": 0.5254237288135594,
+            "risk": 0.016129032258064516
+          },
+          {
+            "coverage": 0.5734463276836158,
+            "risk": 0.04926108374384237
+          },
+          {
+            "coverage": 0.6214689265536724,
+            "risk": 0.045454545454545456
+          },
+          {
+            "coverage": 0.6694915254237288,
+            "risk": 0.0759493670886076
+          },
+          {
+            "coverage": 0.7146892655367232,
+            "risk": 0.1225296442687747
+          },
+          {
+            "coverage": 0.7627118644067796,
+            "risk": 0.17777777777777778
+          },
+          {
+            "coverage": 0.8107344632768362,
+            "risk": 0.21602787456445993
+          },
+          {
+            "coverage": 0.8587570621468926,
+            "risk": 0.20723684210526316
+          },
+          {
+            "coverage": 0.903954802259887,
+            "risk": 0.196875
+          },
+          {
+            "coverage": 0.9519774011299436,
+            "risk": 0.22255192878338279
+          },
+          {
+            "coverage": 1.0,
+            "risk": 0.2598870056497175
+          }
+        ],
+        "corpus": "requests",
+        "task_id": "T3",
+        "ablation": "structure_only"
+      },
+      {
+        "task": "requests:T3:no_structure",
+        "n_rows": 1767,
+        "n_train_samples": 18,
+        "n_val_samples": 6,
+        "n_test_samples": 6,
+        "feature_cols": [
+          "cochange_cond",
+          "cochange_count",
+          "cochange_recency_days",
+          "is_test",
+          "n_tests_edges",
+          "path_churn",
+          "tests_edge_to_seed"
+        ],
+        "metrics": [
+          {
+            "name": "B5_heuristic",
+            "task": "requests:T3:no_structure",
+            "split": "train",
+            "n_samples": 9,
+            "mean_pr_auc": 0.9728665970045279,
+            "mean_recall_at_3": 0.23508554937126366,
+            "mean_recall_at_10": 0.6082938225795369,
+            "mean_precision_at_3": 0.8888888888888888
+          },
+          {
+            "name": "B5_heuristic",
+            "task": "requests:T3:no_structure",
+            "split": "val",
+            "n_samples": 3,
+            "mean_pr_auc": 1.0,
+            "mean_recall_at_3": 0.3061224489795918,
+            "mean_recall_at_10": 0.7346938775510203,
+            "mean_precision_at_3": 1.0
+          },
+          {
+            "name": "B5_heuristic",
+            "task": "requests:T3:no_structure",
+            "split": "test",
+            "n_samples": 3,
+            "mean_pr_auc": 1.0,
+            "mean_recall_at_3": 0.11442006269592475,
+            "mean_recall_at_10": 0.3814002089864159,
+            "mean_precision_at_3": 1.0
+          },
+          {
+            "name": "B6_logreg",
+            "task": "requests:T3:no_structure",
+            "split": "train",
+            "n_samples": 9,
+            "mean_pr_auc": 1.0,
+            "mean_recall_at_3": 0.2502370645227787,
+            "mean_recall_at_10": 0.6436473579330723,
+            "mean_precision_at_3": 1.0
+          },
+          {
+            "name": "B6_logreg",
+            "task": "requests:T3:no_structure",
+            "split": "val",
+            "n_samples": 3,
+            "mean_pr_auc": 1.0,
+            "mean_recall_at_3": 0.3061224489795918,
+            "mean_recall_at_10": 0.7346938775510203,
+            "mean_precision_at_3": 1.0
+          },
+          {
+            "name": "B6_logreg",
+            "task": "requests:T3:no_structure",
+            "split": "test",
+            "n_samples": 3,
+            "mean_pr_auc": 1.0,
+            "mean_recall_at_3": 0.11442006269592475,
+            "mean_recall_at_10": 0.3814002089864159,
+            "mean_precision_at_3": 1.0
+          },
+          {
+            "name": "B7_gbdt",
+            "task": "requests:T3:no_structure",
+            "split": "train",
+            "n_samples": 9,
+            "mean_pr_auc": 1.0,
+            "mean_recall_at_3": 0.2502370645227787,
+            "mean_recall_at_10": 0.6436473579330723,
+            "mean_precision_at_3": 1.0
+          },
+          {
+            "name": "B7_gbdt_calibrated",
+            "task": "requests:T3:no_structure",
+            "split": "val",
+            "n_samples": 3,
+            "mean_pr_auc": 1.0,
+            "mean_recall_at_3": 0.3061224489795918,
+            "mean_recall_at_10": 0.7346938775510203,
+            "mean_precision_at_3": 1.0
+          },
+          {
+            "name": "B7_gbdt_calibrated",
+            "task": "requests:T3:no_structure",
+            "split": "test",
+            "n_samples": 3,
+            "mean_pr_auc": 1.0,
+            "mean_recall_at_3": 0.11442006269592475,
+            "mean_recall_at_10": 0.3814002089864159,
+            "mean_precision_at_3": 1.0
+          }
+        ],
+        "calibration": {
+          "raw": {
+            "brier": 0.3057754243085148,
+            "ece": 0.30785930946609646,
+            "n": 354
+          },
+          "calibrated": {
+            "brier": 0.2823787282925954,
+            "ece": 0.295430604591948,
+            "n": 354
+          }
+        },
+        "abstention": {
+          "threshold": 0.95,
+          "coverage": 0.8361581920903954,
+          "risk": 0.17567567567567569,
+          "n_answered": 296
+        },
+        "risk_coverage": [
+          {
+            "coverage": 0.09887005649717515,
+            "risk": 0.0
+          },
+          {
+            "coverage": 0.14689265536723164,
+            "risk": 0.0
+          },
+          {
+            "coverage": 0.19491525423728814,
+            "risk": 0.0
+          },
+          {
+            "coverage": 0.24293785310734464,
+            "risk": 0.0
+          },
+          {
+            "coverage": 0.288135593220339,
+            "risk": 0.0
+          },
+          {
+            "coverage": 0.3361581920903955,
+            "risk": 0.0
+          },
+          {
+            "coverage": 0.384180790960452,
+            "risk": 0.0
+          },
+          {
+            "coverage": 0.4322033898305085,
+            "risk": 0.0
+          },
+          {
+            "coverage": 0.480225988700565,
+            "risk": 0.0
+          },
+          {
+            "coverage": 0.5254237288135594,
+            "risk": 0.0
+          },
+          {
+            "coverage": 0.5734463276836158,
+            "risk": 0.0
+          },
+          {
+            "coverage": 0.6214689265536724,
+            "risk": 0.0
+          },
+          {
+            "coverage": 0.6694915254237288,
+            "risk": 0.012658227848101266
+          },
+          {
+            "coverage": 0.7146892655367232,
+            "risk": 0.07509881422924901
+          },
+          {
+            "coverage": 0.7627118644067796,
+            "risk": 0.13333333333333333
+          },
+          {
+            "coverage": 0.8107344632768362,
+            "risk": 0.18118466898954705
+          },
+          {
+            "coverage": 0.8587570621468926,
+            "risk": 0.19736842105263158
+          },
+          {
+            "coverage": 0.903954802259887,
+            "risk": 0.2375
+          },
+          {
+            "coverage": 0.9519774011299436,
+            "risk": 0.27596439169139464
+          },
+          {
+            "coverage": 1.0,
+            "risk": 0.3107344632768362
+          }
+        ],
+        "corpus": "requests",
+        "task_id": "T3",
+        "ablation": "no_structure"
+      },
+      {
+        "task": "requests:T3:no_history",
+        "n_rows": 1767,
+        "n_train_samples": 18,
+        "n_val_samples": 6,
+        "n_test_samples": 6,
+        "feature_cols": [
+          "cand_deg",
+          "cand_in_changed_paths",
+          "is_test",
+          "min_hops",
+          "n_changed_paths",
+          "n_seeds",
+          "n_tests_edges",
+          "reachable_k1",
+          "reachable_k2",
+          "reachable_k3",
+          "same_dir",
+          "same_path",
+          "seed_max_deg",
+          "seed_overlap_name",
+          "tests_edge_to_seed"
+        ],
+        "metrics": [
+          {
+            "name": "B5_heuristic",
+            "task": "requests:T3:no_history",
+            "split": "train",
+            "n_samples": 9,
+            "mean_pr_auc": 0.9728665970045279,
+            "mean_recall_at_3": 0.23508554937126366,
+            "mean_recall_at_10": 0.6082938225795369,
+            "mean_precision_at_3": 0.8888888888888888
+          },
+          {
+            "name": "B5_heuristic",
+            "task": "requests:T3:no_history",
+            "split": "val",
+            "n_samples": 3,
+            "mean_pr_auc": 1.0,
+            "mean_recall_at_3": 0.3061224489795918,
+            "mean_recall_at_10": 0.7346938775510203,
+            "mean_precision_at_3": 1.0
+          },
+          {
+            "name": "B5_heuristic",
+            "task": "requests:T3:no_history",
+            "split": "test",
+            "n_samples": 3,
+            "mean_pr_auc": 1.0,
+            "mean_recall_at_3": 0.11442006269592475,
+            "mean_recall_at_10": 0.3814002089864159,
+            "mean_precision_at_3": 1.0
+          },
+          {
+            "name": "B6_logreg",
+            "task": "requests:T3:no_history",
+            "split": "train",
+            "n_samples": 9,
+            "mean_pr_auc": 1.0,
+            "mean_recall_at_3": 0.2502370645227787,
+            "mean_recall_at_10": 0.6436473579330723,
+            "mean_precision_at_3": 1.0
+          },
+          {
+            "name": "B6_logreg",
+            "task": "requests:T3:no_history",
+            "split": "val",
+            "n_samples": 3,
+            "mean_pr_auc": 1.0,
+            "mean_recall_at_3": 0.3061224489795918,
+            "mean_recall_at_10": 0.7346938775510203,
+            "mean_precision_at_3": 1.0
+          },
+          {
+            "name": "B6_logreg",
+            "task": "requests:T3:no_history",
+            "split": "test",
+            "n_samples": 3,
+            "mean_pr_auc": 1.0,
+            "mean_recall_at_3": 0.11442006269592475,
+            "mean_recall_at_10": 0.3814002089864159,
+            "mean_precision_at_3": 1.0
+          },
+          {
+            "name": "B7_gbdt",
+            "task": "requests:T3:no_history",
+            "split": "train",
+            "n_samples": 9,
+            "mean_pr_auc": 1.0,
+            "mean_recall_at_3": 0.2502370645227787,
+            "mean_recall_at_10": 0.6436473579330723,
+            "mean_precision_at_3": 1.0
+          },
+          {
+            "name": "B7_gbdt_calibrated",
+            "task": "requests:T3:no_history",
+            "split": "val",
+            "n_samples": 3,
+            "mean_pr_auc": 1.0,
+            "mean_recall_at_3": 0.3061224489795918,
+            "mean_recall_at_10": 0.7346938775510203,
+            "mean_precision_at_3": 1.0
+          },
+          {
+            "name": "B7_gbdt_calibrated",
+            "task": "requests:T3:no_history",
+            "split": "test",
+            "n_samples": 3,
+            "mean_pr_auc": 1.0,
+            "mean_recall_at_3": 0.11442006269592475,
+            "mean_recall_at_10": 0.3814002089864159,
+            "mean_precision_at_3": 1.0
+          }
+        ],
+        "calibration": {
+          "raw": {
+            "brier": 0.2907643037862126,
+            "ece": 0.29085728225012925,
+            "n": 354
+          },
+          "calibrated": {
+            "brier": 0.13574785276323592,
+            "ece": 0.1107962575073434,
+            "n": 354
+          }
+        },
+        "abstention": {
+          "threshold": 0.56,
+          "coverage": 0.8757062146892656,
+          "risk": 0.11935483870967742,
+          "n_answered": 310
+        },
+        "risk_coverage": [
+          {
+            "coverage": 0.09887005649717515,
+            "risk": 0.0
+          },
+          {
+            "coverage": 0.14689265536723164,
+            "risk": 0.0
+          },
+          {
+            "coverage": 0.19491525423728814,
+            "risk": 0.0
+          },
+          {
+            "coverage": 0.24293785310734464,
+            "risk": 0.0
+          },
+          {
+            "coverage": 0.288135593220339,
+            "risk": 0.0
+          },
+          {
+            "coverage": 0.3361581920903955,
+            "risk": 0.0
+          },
+          {
+            "coverage": 0.384180790960452,
+            "risk": 0.0
+          },
+          {
+            "coverage": 0.4322033898305085,
+            "risk": 0.0
+          },
+          {
+            "coverage": 0.480225988700565,
+            "risk": 0.0
+          },
+          {
+            "coverage": 0.5254237288135594,
+            "risk": 0.0
+          },
+          {
+            "coverage": 0.5734463276836158,
+            "risk": 0.0
+          },
+          {
+            "coverage": 0.6214689265536724,
+            "risk": 0.031818181818181815
+          },
+          {
+            "coverage": 0.6694915254237288,
+            "risk": 0.029535864978902954
+          },
+          {
+            "coverage": 0.7146892655367232,
+            "risk": 0.07509881422924901
+          },
+          {
+            "coverage": 0.7627118644067796,
+            "risk": 0.13333333333333333
+          },
+          {
+            "coverage": 0.8107344632768362,
+            "risk": 0.1289198606271777
+          },
+          {
+            "coverage": 0.8587570621468926,
+            "risk": 0.12171052631578948
+          },
+          {
+            "coverage": 0.903954802259887,
+            "risk": 0.115625
+          },
+          {
+            "coverage": 0.9519774011299436,
+            "risk": 0.12462908011869436
+          },
+          {
+            "coverage": 1.0,
+            "risk": 0.16666666666666666
+          }
+        ],
+        "corpus": "requests",
+        "task_id": "T3",
+        "ablation": "no_history"
+      },
+      {
+        "task": "requests:T3:no_test",
+        "n_rows": 1767,
+        "n_train_samples": 18,
+        "n_val_samples": 6,
+        "n_test_samples": 6,
+        "feature_cols": [
+          "cand_deg",
+          "cand_in_changed_paths",
+          "cochange_cond",
+          "cochange_count",
+          "cochange_recency_days",
+          "min_hops",
+          "n_changed_paths",
+          "n_seeds",
+          "path_churn",
+          "reachable_k1",
+          "reachable_k2",
+          "reachable_k3",
+          "same_dir",
+          "same_path",
+          "seed_max_deg",
+          "seed_overlap_name"
+        ],
+        "metrics": [
+          {
+            "name": "B5_heuristic",
+            "task": "requests:T3:no_test",
+            "split": "train",
+            "n_samples": 9,
+            "mean_pr_auc": 0.9728665970045279,
+            "mean_recall_at_3": 0.23508554937126366,
+            "mean_recall_at_10": 0.6082938225795369,
+            "mean_precision_at_3": 0.8888888888888888
+          },
+          {
+            "name": "B5_heuristic",
+            "task": "requests:T3:no_test",
+            "split": "val",
+            "n_samples": 3,
+            "mean_pr_auc": 1.0,
+            "mean_recall_at_3": 0.3061224489795918,
+            "mean_recall_at_10": 0.7346938775510203,
+            "mean_precision_at_3": 1.0
+          },
+          {
+            "name": "B5_heuristic",
+            "task": "requests:T3:no_test",
+            "split": "test",
+            "n_samples": 3,
+            "mean_pr_auc": 1.0,
+            "mean_recall_at_3": 0.11442006269592475,
+            "mean_recall_at_10": 0.3814002089864159,
+            "mean_precision_at_3": 1.0
+          },
+          {
+            "name": "B6_logreg",
+            "task": "requests:T3:no_test",
+            "split": "train",
+            "n_samples": 9,
+            "mean_pr_auc": 0.9980984280705142,
+            "mean_recall_at_3": 0.2502370645227787,
+            "mean_recall_at_10": 0.6436473579330723,
+            "mean_precision_at_3": 1.0
+          },
+          {
+            "name": "B6_logreg",
+            "task": "requests:T3:no_test",
+            "split": "val",
+            "n_samples": 3,
+            "mean_pr_auc": 1.0,
+            "mean_recall_at_3": 0.3061224489795918,
+            "mean_recall_at_10": 0.7346938775510203,
+            "mean_precision_at_3": 1.0
+          },
+          {
+            "name": "B6_logreg",
+            "task": "requests:T3:no_test",
+            "split": "test",
+            "n_samples": 3,
+            "mean_pr_auc": 1.0,
+            "mean_recall_at_3": 0.11442006269592475,
+            "mean_recall_at_10": 0.3814002089864159,
+            "mean_precision_at_3": 1.0
+          },
+          {
+            "name": "B7_gbdt",
+            "task": "requests:T3:no_test",
+            "split": "train",
+            "n_samples": 9,
+            "mean_pr_auc": 1.0,
+            "mean_recall_at_3": 0.2502370645227787,
+            "mean_recall_at_10": 0.6436473579330723,
+            "mean_precision_at_3": 1.0
+          },
+          {
+            "name": "B7_gbdt_calibrated",
+            "task": "requests:T3:no_test",
+            "split": "val",
+            "n_samples": 3,
+            "mean_pr_auc": 1.0,
+            "mean_recall_at_3": 0.3061224489795918,
+            "mean_recall_at_10": 0.7346938775510203,
+            "mean_precision_at_3": 1.0
+          },
+          {
+            "name": "B7_gbdt_calibrated",
+            "task": "requests:T3:no_test",
+            "split": "test",
+            "n_samples": 3,
+            "mean_pr_auc": 1.0,
+            "mean_recall_at_3": 0.11442006269592475,
+            "mean_recall_at_10": 0.3814002089864159,
+            "mean_precision_at_3": 1.0
+          }
+        ],
+        "calibration": {
+          "raw": {
+            "brier": 0.3102551724679119,
+            "ece": 0.3104473737629193,
+            "n": 354
+          },
+          "calibrated": {
+            "brier": 0.3029848595879838,
+            "ece": 0.3060025988718359,
+            "n": 354
+          }
+        },
+        "abstention": {
+          "threshold": 0.98,
+          "coverage": 0.9491525423728814,
+          "risk": 0.2857142857142857,
+          "n_answered": 336
+        },
+        "risk_coverage": [
+          {
+            "coverage": 0.09887005649717515,
+            "risk": 0.0
+          },
+          {
+            "coverage": 0.14689265536723164,
+            "risk": 0.0
+          },
+          {
+            "coverage": 0.19491525423728814,
+            "risk": 0.0
+          },
+          {
+            "coverage": 0.24293785310734464,
+            "risk": 0.0
+          },
+          {
+            "coverage": 0.288135593220339,
+            "risk": 0.0
+          },
+          {
+            "coverage": 0.3361581920903955,
+            "risk": 0.0
+          },
+          {
+            "coverage": 0.384180790960452,
+            "risk": 0.0
+          },
+          {
+            "coverage": 0.4322033898305085,
+            "risk": 0.0
+          },
+          {
+            "coverage": 0.480225988700565,
+            "risk": 0.0
+          },
+          {
+            "coverage": 0.5254237288135594,
+            "risk": 0.0
+          },
+          {
+            "coverage": 0.5734463276836158,
+            "risk": 0.0
+          },
+          {
+            "coverage": 0.6214689265536724,
+            "risk": 0.0
+          },
+          {
+            "coverage": 0.6694915254237288,
+            "risk": 0.029535864978902954
+          },
+          {
+            "coverage": 0.7146892655367232,
+            "risk": 0.09090909090909091
+          },
+          {
+            "coverage": 0.7627118644067796,
+            "risk": 0.14814814814814814
+          },
+          {
+            "coverage": 0.8107344632768362,
+            "risk": 0.18118466898954705
+          },
+          {
+            "coverage": 0.8587570621468926,
+            "risk": 0.21052631578947367
+          },
+          {
+            "coverage": 0.903954802259887,
+            "risk": 0.25
+          },
+          {
+            "coverage": 0.9519774011299436,
+            "risk": 0.2878338278931751
+          },
+          {
+            "coverage": 1.0,
+            "risk": 0.3107344632768362
+          }
+        ],
+        "corpus": "requests",
+        "task_id": "T3",
+        "ablation": "no_test"
+      },
+      {
+        "task": "requests:T1",
+        "n_rows": 20537,
+        "n_train_samples": 18,
+        "n_val_samples": 6,
+        "n_test_samples": 6,
+        "feature_cols": [
+          "cand_deg",
+          "cand_in_changed_paths",
+          "cochange_cond",
+          "cochange_count",
+          "cochange_recency_days",
+          "is_test",
+          "min_hops",
+          "n_changed_paths",
+          "n_seeds",
+          "n_tests_edges",
+          "path_churn",
+          "reachable_k1",
+          "reachable_k2",
+          "reachable_k3",
+          "same_dir",
+          "same_path",
+          "seed_max_deg",
+          "seed_overlap_name",
+          "tests_edge_to_seed"
+        ],
+        "metrics": [
+          {
+            "name": "B5_heuristic",
+            "task": "requests:T1",
+            "split": "train",
+            "n_samples": 18,
+            "mean_pr_auc": 1.0,
+            "mean_recall_at_3": 0.07097922850998989,
+            "mean_recall_at_10": 0.12548631725552195,
+            "mean_precision_at_3": 1.0
+          },
+          {
+            "name": "B5_heuristic",
+            "task": "requests:T1",
+            "split": "val",
+            "n_samples": 6,
+            "mean_pr_auc": 1.0,
+            "mean_recall_at_3": 0.10417801007777626,
+            "mean_recall_at_10": 0.18059336692592087,
+            "mean_precision_at_3": 1.0
+          },
+          {
+            "name": "B5_heuristic",
+            "task": "requests:T1",
+            "split": "test",
+            "n_samples": 6,
+            "mean_pr_auc": 1.0,
+            "mean_recall_at_3": 0.10387099484241531,
+            "mean_recall_at_10": 0.17956998280805112,
+            "mean_precision_at_3": 1.0
+          },
+          {
+            "name": "B6_logreg",
+            "task": "requests:T1",
+            "split": "train",
+            "n_samples": 18,
+            "mean_pr_auc": 1.0,
+            "mean_recall_at_3": 0.07097922850998989,
+            "mean_recall_at_10": 0.12548631725552195,
+            "mean_precision_at_3": 1.0
+          },
+          {
+            "name": "B6_logreg",
+            "task": "requests:T1",
+            "split": "val",
+            "n_samples": 6,
+            "mean_pr_auc": 1.0,
+            "mean_recall_at_3": 0.10417801007777626,
+            "mean_recall_at_10": 0.18059336692592087,
+            "mean_precision_at_3": 1.0
+          },
+          {
+            "name": "B6_logreg",
+            "task": "requests:T1",
+            "split": "test",
+            "n_samples": 6,
+            "mean_pr_auc": 1.0,
+            "mean_recall_at_3": 0.10387099484241531,
+            "mean_recall_at_10": 0.17956998280805112,
+            "mean_precision_at_3": 1.0
+          },
+          {
+            "name": "B7_gbdt",
+            "task": "requests:T1",
+            "split": "train",
+            "n_samples": 18,
+            "mean_pr_auc": 1.0,
+            "mean_recall_at_3": 0.07097922850998989,
+            "mean_recall_at_10": 0.12548631725552195,
+            "mean_precision_at_3": 1.0
+          },
+          {
+            "name": "B7_gbdt_calibrated",
+            "task": "requests:T1",
+            "split": "val",
+            "n_samples": 6,
+            "mean_pr_auc": 1.0,
+            "mean_recall_at_3": 0.10417801007777626,
+            "mean_recall_at_10": 0.18059336692592087,
+            "mean_precision_at_3": 1.0
+          },
+          {
+            "name": "B7_gbdt_calibrated",
+            "task": "requests:T1",
+            "split": "test",
+            "n_samples": 6,
+            "mean_pr_auc": 1.0,
+            "mean_recall_at_3": 0.10387099484241531,
+            "mean_recall_at_10": 0.17956998280805112,
+            "mean_precision_at_3": 1.0
+          }
+        ],
+        "calibration": {
+          "raw": {
+            "brier": 2.809600920036721e-14,
+            "ece": 1.6761864216723417e-07,
+            "n": 4116
+          },
+          "calibrated": {
+            "brier": 0.0,
+            "ece": 0.0,
+            "n": 4116
+          }
+        },
+        "abstention": {
+          "threshold": 0.5,
+          "coverage": 1.0,
+          "risk": 0.0,
+          "n_answered": 4116
+        },
+        "risk_coverage": [
+          {
+            "coverage": 0.1000971817298348,
+            "risk": 0.0
+          },
+          {
+            "coverage": 0.14747327502429544,
+            "risk": 0.0
+          },
+          {
+            "coverage": 0.19484936831875607,
+            "risk": 0.0
+          },
+          {
+            "coverage": 0.2422254616132167,
+            "risk": 0.0
+          },
+          {
+            "coverage": 0.2893586005830904,
+            "risk": 0.0
+          },
+          {
+            "coverage": 0.336734693877551,
+            "risk": 0.0
+          },
+          {
+            "coverage": 0.38411078717201164,
+            "risk": 0.0
+          },
+          {
+            "coverage": 0.4314868804664723,
+            "risk": 0.0
+          },
+          {
+            "coverage": 0.47886297376093295,
+            "risk": 0.0
+          },
+          {
+            "coverage": 0.5262390670553936,
+            "risk": 0.0
+          },
+          {
+            "coverage": 0.5736151603498543,
+            "risk": 0.0
+          },
+          {
+            "coverage": 0.6209912536443148,
+            "risk": 0.0
+          },
+          {
+            "coverage": 0.6683673469387755,
+            "risk": 0.0
+          },
+          {
+            "coverage": 0.7157434402332361,
+            "risk": 0.0
+          },
+          {
+            "coverage": 0.7631195335276968,
+            "risk": 0.0
+          },
+          {
+            "coverage": 0.8104956268221575,
+            "risk": 0.0
+          },
+          {
+            "coverage": 0.857871720116618,
+            "risk": 0.0
+          },
+          {
+            "coverage": 0.9052478134110787,
+            "risk": 0.0
+          },
+          {
+            "coverage": 0.9526239067055393,
+            "risk": 0.0
+          },
+          {
+            "coverage": 1.0,
+            "risk": 0.0
+          }
+        ],
+        "corpus": "requests",
+        "task_id": "T1",
+        "ablation": "full"
+      }
+    ]
+  }
+}

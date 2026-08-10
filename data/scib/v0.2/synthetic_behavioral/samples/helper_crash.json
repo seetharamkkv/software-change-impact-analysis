@@ -1,0 +1,136 @@
+{
+  "sample_id": "synthetic/behavioral::helper_crash",
+  "repo_id": "synthetic/behavioral/helper_crash",
+  "parent_sha": "97afacda9bca5639cee6345eb5ebd3282b310216",
+  "child_sha": "880c47c4da72ac2ee5b03521a8ce8face15e05ba",
+  "timestamp_unix": 1786219130,
+  "changed_entities": [
+    {
+      "entity_id": "util.py::module::util",
+      "kind": "module",
+      "qualname": "util",
+      "path": "util.py"
+    },
+    {
+      "entity_id": "util.py::file::util.py",
+      "kind": "file",
+      "qualname": "util.py",
+      "path": "util.py"
+    },
+    {
+      "entity_id": "util.py::function::util.fmt",
+      "kind": "function",
+      "qualname": "util.fmt",
+      "path": "util.py"
+    }
+  ],
+  "changed_paths": [
+    "util.py"
+  ],
+  "candidates": [
+    {
+      "entity_id": "svc.py::module::svc",
+      "kind": "module",
+      "qualname": "svc",
+      "path": "svc.py"
+    },
+    {
+      "entity_id": "svc.py::function::svc.show",
+      "kind": "function",
+      "qualname": "svc.show",
+      "path": "svc.py"
+    },
+    {
+      "entity_id": "test_svc.py::module::test_svc",
+      "kind": "module",
+      "qualname": "test_svc",
+      "path": "test_svc.py"
+    },
+    {
+      "entity_id": "test_svc.py::test::test_svc.test_format_ok",
+      "kind": "test",
+      "qualname": "test_svc.test_format_ok",
+      "path": "test_svc.py"
+    },
+    {
+      "entity_id": "test_svc.py::test::test_svc.test_control",
+      "kind": "test",
+      "qualname": "test_svc.test_control",
+      "path": "test_svc.py"
+    },
+    {
+      "entity_id": "util.py::module::util",
+      "kind": "module",
+      "qualname": "util",
+      "path": "util.py"
+    },
+    {
+      "entity_id": "util.py::function::util.fmt",
+      "kind": "function",
+      "qualname": "util.fmt",
+      "path": "util.py"
+    }
+  ],
+  "labels": [
+    {
+      "task": "T1",
+      "positives": [
+        "svc.py::function::svc.show",
+        "svc.py::module::svc",
+        "test_svc.py::module::test_svc",
+        "test_svc.py::test::test_svc.test_control",
+        "test_svc.py::test::test_svc.test_format_ok",
+        "util.py::function::util.fmt",
+        "util.py::module::util"
+      ],
+      "negatives": [],
+      "tier": "gold",
+      "notes": null
+    },
+    {
+      "task": "T3",
+      "positives": [
+        "test_svc.py::test::test_svc.test_format_ok"
+      ],
+      "negatives": [
+        "test_svc.py::test::test_svc.test_control"
+      ],
+      "tier": "gold",
+      "notes": "synthetic_behavioral:helper_crash; child pytest fails these tests"
+    },
+    {
+      "task": "T4",
+      "positives": [
+        "svc.py::function::svc.show"
+      ],
+      "negatives": [
+        "svc.py::file::svc.py",
+        "svc.py::module::svc",
+        "test_svc.py::file::test_svc.py",
+        "test_svc.py::module::test_svc",
+        "util.py::file::util.py",
+        "util.py::function::util.fmt",
+        "util.py::module::util"
+      ],
+      "tier": "gold",
+      "notes": "from tests edges of failing tests"
+    }
+  ],
+  "feature_refs": {
+    "snapshot_dir": "data\\scib\\v0.2\\synthetic_behavioral\\snapshots\\helper_crash",
+    "entity_table": "data\\scib\\v0.2\\synthetic_behavioral\\snapshots\\helper_crash\\entities.parquet",
+    "edge_table": "data\\scib\\v0.2\\synthetic_behavioral\\snapshots\\helper_crash\\edges.parquet",
+    "history_cutoff_sha": "97afacda9bca5639cee6345eb5ebd3282b310216",
+    "extra": {}
+  },
+  "split_tags": {
+    "temporal_fold": "synthetic_behavioral_v02",
+    "repo_fold": "synthetic/helper_crash",
+    "language": "python"
+  },
+  "schema_version": "scib-sample-v0.1",
+  "metadata": {
+    "label_track": "behavioral_gold",
+    "scenario": "helper_crash"
+  }
+}

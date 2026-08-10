@@ -1,0 +1,421 @@
+[
+  {
+    "sample_id": "psf/requests::0e28c8f1::16b418b4",
+    "child_sha": "16b418b44a04981ec452df607730079a6178a804",
+    "changed_paths": [
+      "requests/models.py"
+    ],
+    "counts": {
+      "T1": 648,
+      "T2": 9,
+      "T3": 7,
+      "T4": 216
+    },
+    "t3_tier": "gold",
+    "decision": "pending"
+  },
+  {
+    "sample_id": "psf/requests::147c8511::6e5b15d5",
+    "child_sha": "6e5b15d542a4e85945fd72066bb6cecbc3a82191",
+    "changed_paths": [
+      "requests/sessions.py",
+      "tests/test_requests.py"
+    ],
+    "counts": {
+      "T1": 654,
+      "T2": 106,
+      "T3": 7,
+      "T4": 216
+    },
+    "t3_tier": "gold",
+    "decision": "pending"
+  },
+  {
+    "sample_id": "psf/requests::16b418b4::4d394574",
+    "child_sha": "4d394574f5555a8ddcc38f707e0c9f57f55d9a3b",
+    "changed_paths": [
+      "requests/__version__.py"
+    ],
+    "counts": {
+      "T1": 592,
+      "T2": 57,
+      "T3": 0,
+      "T4": 1
+    },
+    "t3_tier": "bronze_static_proxy",
+    "decision": "pending"
+  },
+  {
+    "sample_id": "psf/requests::1dcf3b71::da9996fe",
+    "child_sha": "da9996fe4dc63356e9467d0a5e10df3d89a8528e",
+    "changed_paths": [
+      "requests/__version__.py"
+    ],
+    "counts": {
+      "T1": 592,
+      "T2": 57,
+      "T3": 0,
+      "T4": 1
+    },
+    "t3_tier": "bronze_static_proxy",
+    "decision": "pending"
+  },
+  {
+    "sample_id": "psf/requests::2c193bda::8112fcc7",
+    "child_sha": "8112fcc7beb15e1cdc66180c10a3290174866828",
+    "changed_paths": [
+      "requests/adapters.py",
+      "requests/auth.py",
+      "requests/models.py",
+      "requests/sessions.py",
+      "requests/utils.py",
+      "tests/test_requests.py"
+    ],
+    "counts": {
+      "T1": 654,
+      "T2": 210,
+      "T3": 29,
+      "T4": 260
+    },
+    "t3_tier": "gold",
+    "decision": "pending"
+  },
+  {
+    "sample_id": "psf/requests::2d551768::2a6f290b",
+    "child_sha": "2a6f290bc09324406708a4d404a88a45d848ddf9",
+    "changed_paths": [
+      "requests/__init__.py",
+      "requests/__version__.py",
+      "requests/_internal_utils.py",
+      "requests/adapters.py",
+      "requests/api.py",
+      "requests/auth.py",
+      "requests/certs.py",
+      "requests/compat.py",
+      "requests/cookies.py",
+      "requests/exceptions.py",
+      "requests/help.py",
+      "requests/hooks.py",
+      "requests/models.py",
+      "requests/packages.py",
+      "requests/sessions.py",
+      "requests/status_codes.py",
+      "requests/structures.py",
+      "requests/utils.py",
+      "setup.py",
+      "tests/__init__.py",
+      "tests/compat.py",
+      "tests/conftest.py",
+      "tests/test_help.py",
+      "tests/test_hooks.py",
+      "tests/test_lowlevel.py",
+      "tests/test_requests.py",
+      "tests/test_structures.py",
+      "tests/test_testserver.py",
+      "tests/test_utils.py",
+      "tests/testserver/server.py",
+      "tests/utils.py"
+    ],
+    "counts": {
+      "T1": 679,
+      "T2": 0,
+      "T3": 55,
+      "T4": 273
+    },
+    "t3_tier": "gold",
+    "decision": "pending"
+  },
+  {
+    "sample_id": "psf/requests::2ecdb685::dfe46c1b",
+    "child_sha": "dfe46c1b7f55c9377caecba2119be14d3cce74e5",
+    "changed_paths": [
+      "requests/utils.py"
+    ],
+    "counts": {
+      "T1": 626,
+      "T2": 355,
+      "T3": 22,
+      "T4": 115
+    },
+    "t3_tier": "gold",
+    "decision": "pending"
+  },
+  {
+    "sample_id": "psf/requests::30222533::74ea7cf7",
+    "child_sha": "74ea7cf7a6a27a4eeb2ae24e162bcc942a6706d5",
+    "changed_paths": [
+      "requests/sessions.py",
+      "tests/test_requests.py"
+    ],
+    "counts": {
+      "T1": 653,
+      "T2": 10,
+      "T3": 7,
+      "T4": 216
+    },
+    "t3_tier": "gold",
+    "decision": "pending"
+  },
+  {
+    "sample_id": "psf/requests::4d394574::bda7f017",
+    "child_sha": "bda7f0171f8bba17989d3a2c28dfa9a9261b1b65",
+    "changed_paths": [
+      "requests/models.py"
+    ],
+    "counts": {
+      "T1": 648,
+      "T2": 8,
+      "T3": 7,
+      "T4": 216
+    },
+    "t3_tier": "gold",
+    "decision": "pending"
+  },
+  {
+    "sample_id": "psf/requests::51716c4e::87d63de8",
+    "child_sha": "87d63de8739263bbe17034fba2285c79780da7e8",
+    "changed_paths": [
+      "requests/__version__.py"
+    ],
+    "counts": {
+      "T1": 593,
+      "T2": 28,
+      "T3": 0,
+      "T4": 1
+    },
+    "t3_tier": "bronze_static_proxy",
+    "decision": "pending"
+  },
+  {
+    "sample_id": "psf/requests::60865f21::e36f3459",
+    "child_sha": "e36f34597ca96c40dbb81d63a8fe9ac0860b8dc3",
+    "changed_paths": [
+      "requests/_internal_utils.py",
+      "requests/utils.py",
+      "tests/test_requests.py"
+    ],
+    "counts": {
+      "T1": 651,
+      "T2": 58,
+      "T3": 22,
+      "T4": 114
+    },
+    "t3_tier": "gold",
+    "decision": "pending"
+  },
+  {
+    "sample_id": "psf/requests::61c324da::16a17a3c",
+    "child_sha": "16a17a3ca7134b0a56c49653165ef37cb6acfece",
+    "changed_paths": [
+      "setup.py"
+    ],
+    "counts": {
+      "T1": 5,
+      "T2": 289,
+      "T3": 0,
+      "T4": 5
+    },
+    "t3_tier": "bronze_static_proxy",
+    "decision": "pending"
+  },
+  {
+    "sample_id": "psf/requests::678fca84::e9fa2e2d",
+    "child_sha": "e9fa2e2da3076e4f55f18b3f4a169c7b3916b272",
+    "changed_paths": [
+      "setup.py"
+    ],
+    "counts": {
+      "T1": 5,
+      "T2": 603,
+      "T3": 0,
+      "T4": 5
+    },
+    "t3_tier": "bronze_static_proxy",
+    "decision": "pending"
+  },
+  {
+    "sample_id": "psf/requests::6e5b15d5::22db55a8",
+    "child_sha": "22db55a8896b69e53d0a3cc2764c27b832c81478",
+    "changed_paths": [
+      "requests/api.py"
+    ],
+    "counts": {
+      "T1": 479,
+      "T2": 128,
+      "T3": 0,
+      "T4": 9
+    },
+    "t3_tier": "gold",
+    "decision": "pending"
+  },
+  {
+    "sample_id": "psf/requests::7104ad4b::c57f1f0c",
+    "child_sha": "c57f1f0ca10e61771b459c857182c23626607312",
+    "changed_paths": [
+      "requests/__init__.py",
+      "setup.py"
+    ],
+    "counts": {
+      "T1": 655,
+      "T2": 1,
+      "T3": 49,
+      "T4": 271
+    },
+    "t3_tier": "gold",
+    "decision": "pending"
+  },
+  {
+    "sample_id": "psf/requests::73793ce4::0e28c8f1",
+    "child_sha": "0e28c8f1dc1db297fb2ba5a953bee2097a554c38",
+    "changed_paths": [
+      "setup.py"
+    ],
+    "counts": {
+      "T1": 5,
+      "T2": 50,
+      "T3": 0,
+      "T4": 5
+    },
+    "t3_tier": "bronze_static_proxy",
+    "decision": "pending"
+  },
+  {
+    "sample_id": "psf/requests::74ea7cf7::147c8511",
+    "child_sha": "147c8511ddbfa5e8f71bbf5c18ede0c4ceb3bba4",
+    "changed_paths": [
+      "requests/__version__.py"
+    ],
+    "counts": {
+      "T1": 594,
+      "T2": 329,
+      "T3": 0,
+      "T4": 1
+    },
+    "t3_tier": "bronze_static_proxy",
+    "decision": "pending"
+  },
+  {
+    "sample_id": "psf/requests::7f694b79::26bea1e4",
+    "child_sha": "26bea1e498d6e234fbc9ce8e07c0389bac73810b",
+    "changed_paths": [
+      "requests/adapters.py"
+    ],
+    "counts": {
+      "T1": 629,
+      "T2": 1,
+      "T3": 7,
+      "T4": 216
+    },
+    "t3_tier": "gold",
+    "decision": "pending"
+  },
+  {
+    "sample_id": "psf/requests::87d63de8::f2629e9e",
+    "child_sha": "f2629e9e3c7ce3c3c8c025bcd8db551101cbc773",
+    "changed_paths": [
+      "requests/adapters.py"
+    ],
+    "counts": {
+      "T1": 629,
+      "T2": 274,
+      "T3": 7,
+      "T4": 216
+    },
+    "t3_tier": "gold",
+    "decision": "pending"
+  },
+  {
+    "sample_id": "psf/requests::a5e7169e::210095fd",
+    "child_sha": "210095fd08f790a1ce640354a91c1a264a291360",
+    "changed_paths": [
+      "requests/utils.py",
+      "tests/test_utils.py"
+    ],
+    "counts": {
+      "T1": 643,
+      "T2": 249,
+      "T3": 21,
+      "T4": 114
+    },
+    "t3_tier": "gold",
+    "decision": "pending"
+  },
+  {
+    "sample_id": "psf/requests::cb233a10::79f2ec3a",
+    "child_sha": "79f2ec3acc4e24fef6e6ce31ad7b1d4e2f77be31",
+    "changed_paths": [
+      "requests/utils.py"
+    ],
+    "counts": {
+      "T1": 622,
+      "T2": 84,
+      "T3": 21,
+      "T4": 114
+    },
+    "t3_tier": "gold",
+    "decision": "pending"
+  },
+  {
+    "sample_id": "psf/requests::cdbc2e27::fecf3dc4",
+    "child_sha": "fecf3dc472ddc78e20e96ea0b18e1589110c1d5e",
+    "changed_paths": [
+      "requests/sessions.py"
+    ],
+    "counts": {
+      "T1": 650,
+      "T2": 97,
+      "T3": 0,
+      "T4": 31
+    },
+    "t3_tier": "silver",
+    "decision": "pending"
+  },
+  {
+    "sample_id": "psf/requests::d3d50443::b639e66c",
+    "child_sha": "b639e66c816514e40604d46f0088fbceec1a5149",
+    "changed_paths": [
+      "setup.py"
+    ],
+    "counts": {
+      "T1": 5,
+      "T2": 275,
+      "T3": 0,
+      "T4": 5
+    },
+    "t3_tier": "bronze_static_proxy",
+    "decision": "pending"
+  },
+  {
+    "sample_id": "psf/requests::da9996fe::73793ce4",
+    "child_sha": "73793ce43e3d940a0f8d6b9b8ff125617828d8a1",
+    "changed_paths": [
+      "requests/__init__.py",
+      "setup.py"
+    ],
+    "counts": {
+      "T1": 655,
+      "T2": 50,
+      "T3": 0,
+      "T4": 8
+    },
+    "t3_tier": "silver",
+    "decision": "pending"
+  },
+  {
+    "sample_id": "psf/requests::e90852d2::7f694b79",
+    "child_sha": "7f694b79e114c06fac5ec06019cada5a61e5570f",
+    "changed_paths": [
+      "requests/_internal_utils.py",
+      "requests/utils.py",
+      "tests/test_requests.py"
+    ],
+    "counts": {
+      "T1": 652,
+      "T2": 21,
+      "T3": 0,
+      "T4": 272
+    },
+    "t3_tier": "silver",
+    "decision": "pending"
+  }
+]

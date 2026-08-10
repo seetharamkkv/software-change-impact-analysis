@@ -1,0 +1,5 @@
+{
+  "n": 0,
+  "breaks": [],
+  "note": "Mined 25 production-touching commits (2019-2024); parent vs child pytest found 0 new failures on the offline suite. Green mainline rarely introduces observable breaks without CI-red mining."
+}
