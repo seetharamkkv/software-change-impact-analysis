@@ -17,5 +17,7 @@ jobs:
         run: |
           python -m pip install --upgrade pip
           pip install -e ".[dev,serve]"
+      - name: Build synthetic fixture
+        run: python -c "from scia.bench.synthetic import materialize_fixture; materialize_fixture()"
       - name: Unit + leakage tests
         run: pytest -q --tb=line
